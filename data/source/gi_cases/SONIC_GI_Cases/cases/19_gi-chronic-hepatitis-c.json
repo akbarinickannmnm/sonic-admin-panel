@@ -329,9 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "Plt 168,000/µL، Hb 13.6 g/dL (طبیعی)",
-      "PT/INR": "INR 1.0",
-      "Albumin & Total Protein": "Albumin 4.1 g/dL",
+      "CBC": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 5,800/µL (نرمال: 4,000–11,000)، Plt 168,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100)",
+      "CRP / ESR": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–30)",
+      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
+      "Blood Glucose": "گلوکز ناشتا 102 mg/dL (نرمال: 70–99)",
+      "PT/INR": "PT 12.1 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 4.1 g/dL (نرمال: 3.5–5.0)، Total protein 7.6 g/dL (نرمال: 6.0–8.3)",
+      "Iron Studies": "Ferritin 142 ng/mL (نرمال: 11–307)، آهن سرم 112 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 35٪ (نرمال: 20–50)",
       "Liver Function Tests (LFTs)": "ALT 92 U/L، AST 78 U/L، ALP 105 U/L، Total bilirubin 0.8 mg/dL",
       "Viral Hepatitis Panel": "Anti-HCV مثبت، HCV RNA 1.4×10⁶ IU/mL، ژنوتیپ 1b. HBsAg منفی",
       "Liver Ultrasound": "اکوی کمی درشت کبد، بدون ضایعه کانونی، طحال طبیعی",

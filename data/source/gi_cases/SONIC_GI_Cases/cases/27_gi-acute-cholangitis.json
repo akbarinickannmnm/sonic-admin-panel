@@ -329,10 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "WBC 19,500/µL (نوتروفیل 88٪)، Hb 13.0 g/dL، Plt 180,000/µL",
-      "CRP / ESR": "CRP 165 mg/L",
-      "PT/INR": "INR 1.3",
-      "Renal Function & Electrolytes": "Cr 1.4 mg/dL، BUN 30 mg/dL، Na 134 mmol/L، K 3.9 mmol/L",
+      "CBC": "Hb 13.0 g/dL (نرمال: 12.0–15.5)، WBC 19,500/µL (نرمال: 4,000–11,000)، Plt 180,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)، نوتروفیل 88٪ (نرمال: 40–70٪)",
+      "CRP / ESR": "CRP 165 mg/L (نرمال: کمتر از 5)، ESR 58 mm/h (نرمال: 0–30)",
+      "Renal Function & Electrolytes": "BUN 30 mg/dL (نرمال: 7–20)، Cr 1.4 mg/dL (نرمال: 0.6–1.1)، Na 134 mmol/L (نرمال: 135–145)، K 3.9 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 20 mmol/L (نرمال: 22–29)",
+      "Blood Glucose": "گلوکز تصادفی 152 mg/dL (نرمال: کمتر از 140) (هیپرگلیسمی استرسی)",
+      "PT/INR": "PT 15.9 s (نرمال: 11.0–13.5)، INR 1.3 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 3.2 g/dL (نرمال: 3.5–5.0)، Total protein 6.4 g/dL (نرمال: 6.0–8.3)",
+      "Iron Studies": "Ferritin 486 ng/mL (نرمال: 11–307)، آهن سرم 28 µg/dL (نرمال: 60–170)، TIBC 212 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 13٪ (نرمال: 20–50) (الگوی التهاب حاد)",
       "Liver Function Tests (LFTs)": "ALP 420 U/L، AST 160 U/L، ALT 190 U/L، Total bilirubin 6.8 mg/dL، Direct 5.0 mg/dL",
       "Serum Lipase": "70 U/L (طبیعی)",
       "Abdominal Ultrasound": "CBD متسع (12 mm) با اتساع مجاری داخل کبدی، سنگ در کیسه صفرا",

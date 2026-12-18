@@ -1,0 +1,2746 @@
+diff --git a/data/normalized.json b/data/normalized.json
+index 444e2a3..41e0edc 100644
+--- a/data/normalized.json
++++ b/data/normalized.json
+@@ -1,5 +1,5 @@
+ {
+- "generated": "2026-12-18T10:29:19.397Z",
++ "generated": "2026-12-18T12:23:29.056Z",
+  "courses": [
+   "GI",
+   "Rheumatology"
+@@ -2024,6 +2024,62 @@
+    },
+    "inv": {
+     "results": [
++     {
++      "key": "CBC",
++      "text": "Hb 13.1 g/dL (نرمال: 12.0–15.5)، WBC 6,300/µL (نرمال: 4,000–11,000)، Plt 248,000/µL (نرمال: 150,000–400,000)، MCV 88 fL (نرمال: 80–100)",
++      "abnormal": false,
++      "bank": [
++       "CBC"
++      ]
++     },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 2 mg/L (نرمال: کمتر از 5)، ESR 11 mm/h (نرمال: 0–20)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 13 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 87 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.3 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.3 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 46 ng/mL (نرمال: 11–307)، آهن سرم 92 µg/dL (نرمال: 60–170)، TIBC 331 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 28٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Esophageal Manometry (HRM)",
+       "text": "IRP = 28 mmHg (طبیعی کمتر از ۱۵)، فقدان پریستالسیس در ۱۰۰٪ بلع‌ها، فشار پان‌ازوفاژیال (achalasia type II)",
+@@ -2277,6 +2333,62 @@
+    },
+    "inv": {
+     "results": [
++     {
++      "key": "CBC",
++      "text": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 5,900/µL (نرمال: 4,000–11,000)، Plt 271,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "abnormal": false,
++      "bank": [
++       "CBC"
++      ]
++     },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 1.8 mg/L (نرمال: کمتر از 5)، ESR 9 mm/h (نرمال: 0–20)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 11 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 91 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 11.6 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.5 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 68 ng/mL (نرمال: 11–307)، آهن سرم 105 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 33٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Esophageal pH Monitoring",
+       "text": "زمان مواجهه با اسید 8.2٪ (طبیعی کمتر از ۴٪)، DeMeester score = 24 (طبیعی کمتر از ۱۴.۷)",
+@@ -2522,6 +2634,62 @@
+    },
+    "inv": {
+     "results": [
++     {
++      "key": "CBC",
++      "text": "Hb 15.2 g/dL (نرمال: 13.5–17.5)، WBC 7,400/µL (نرمال: 4,000–11,000)، Plt 256,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "abnormal": false,
++      "bank": [
++       "CBC"
++      ]
++     },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 6.2 mg/L (خفیف بالا؛ هم‌خوان با چاقی) (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 141 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 97 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.8 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.3 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 188 ng/mL (نرمال: 24–336)، آهن سرم 88 µg/dL (نرمال: 60–170)، TIBC 346 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 25٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Upper GI Endoscopy (EGD)",
+       "text": "مخاط سالمونی در مری دیستال به‌صورت زبانه‌ای، Prague C2M4. فتق هیاتال کوچک (۲ سانتی‌متر). بدون ندول یا زخم",
+@@ -2769,12 +2937,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 7,600/µL، Hb 14.8 g/dL، Plt 262,000/µL، ائوزینوفیل 7٪ (مطلق 530/µL، خفیف بالا)",
++      "text": "Hb 14.8 g/dL (نرمال: 13.5–17.5)، WBC 7,600/µL (نرمال: 4,000–11,000)، Plt 262,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)، ائوزینوفیل 7٪ (مطلق 530/µL؛ نرمال: کمتر از 500/µL، خفیف بالا)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 2.4 mg/L (نرمال: کمتر از 5)، ESR 7 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 141 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 90 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.1 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.6 g/dL (نرمال: 3.5–5.0)، Total protein 7.5 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 112 ng/mL (نرمال: 24–336)، آهن سرم 98 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 29٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Upper GI Endoscopy (EGD)",
+       "text": "شیارهای طولی، حلقه‌های متعدد هم‌مرکز (trachealization)، اگزودای سفید، تنگی خفیف لومن. بدون ازوفاژیت اروزیو",
+@@ -3022,23 +3238,23 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 6.8 g/dL، WBC 9,500/µL، Plt 78,000/µL (ترومبوسیتوپنی)، MCV 91 fL",
++      "text": "Hb 6.8 g/dL (نرمال: 13.5–17.5)، WBC 9,500/µL (نرمال: 4,000–11,000)، Plt 78,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100) (ترومبوسیتوپنی)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
+      {
+-      "key": "PT/INR",
+-      "text": "INR 1.9",
++      "key": "CRP / ESR",
++      "text": "CRP 14 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+-       "PT/INR"
++       "CRP / ESR"
+       ]
+      },
+      {
+       "key": "Renal Function & Electrolytes",
+-      "text": "BUN 48 mg/dL، Cr 1.3 mg/dL، Na 133 mmol/L، K 4.0 mmol/L",
++      "text": "BUN 48 mg/dL (نرمال: 7–20)، Cr 1.3 mg/dL (نرمال: 0.7–1.3)، Na 133 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 20 mmol/L (نرمال: 22–29)",
+       "abnormal": false,
+       "bank": [
+        "Renal Function & Electrolytes"
+@@ -3046,20 +3262,36 @@
+      },
+      {
+       "key": "Blood Glucose",
+-      "text": "118 mg/dL",
++      "text": "گلوکز تصادفی 118 mg/dL (نرمال: کمتر از 140)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 23.2 s (نرمال: 11.0–13.5)، INR 1.9 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 2.6 g/dL، Total protein 5.8 g/dL",
++      "text": "Albumin 2.6 g/dL (نرمال: 3.5–5.0)، Total protein 5.8 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 214 ng/mL (نرمال: 24–336)، آهن سرم 54 µg/dL (نرمال: 60–170)، TIBC 262 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 21٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 78 U/L، ALT 42 U/L، ALP 130 U/L، Total bilirubin 3.2 mg/dL، Direct 1.4 mg/dL",
+@@ -3331,28 +3563,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 11.8 g/dL، MCV 78 fL، WBC 7,200/µL، Plt 340,000/µL",
++      "text": "Hb 11.8 g/dL (نرمال: 13.5–17.5)، WBC 7,200/µL (نرمال: 4,000–11,000)، Plt 340,000/µL (نرمال: 150,000–400,000)، MCV 78 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
+      {
+-      "key": "Iron Studies",
+-      "text": "Ferritin 14 ng/mL، آهن سرم پایین، TIBC بالا (الگوی کمبود آهن)",
++      "key": "CRP / ESR",
++      "text": "CRP 9 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–20)",
+       "abnormal": false,
+       "bank": [
+-       "Iron Studies"
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 17 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 94 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.7 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
+       ]
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.5 g/dL",
++      "text": "Albumin 3.5 g/dL (نرمال: 3.5–5.0)، Total protein 6.4 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 14 ng/mL (نرمال: 24–336)، آهن سرم 38 µg/dL (نرمال: 60–170)، TIBC 468 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 8٪ (نرمال: 20–50) (الگوی کمبود آهن)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Timed Barium Esophagram",
+       "text": "تنگی نامنظم و کوتاه مری دیستال به شکل apple-core با اتساع پروگزیمال و تأخیر خروج باریم",
+@@ -3624,12 +3888,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 14.4 g/dL، WBC 6,800/µL، Plt 275,000/µL",
++      "text": "Hb 14.4 g/dL (نرمال: 13.5–17.5)، WBC 6,800/µL (نرمال: 4,000–11,000)، Plt 275,000/µL (نرمال: 150,000–400,000)، MCV 87 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 3.1 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 27 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 89 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 78 ng/mL (نرمال: 24–336)، آهن سرم 85 µg/dL (نرمال: 60–170)، TIBC 360 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 24٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "H. pylori Urea Breath Test (UBT)",
+       "text": "مثبت (DOB 18‰، آستانه 4‰)",
+@@ -3893,20 +4205,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 11.4 g/dL، MCV 82 fL، WBC 7,900/µL، Plt 310,000/µL",
++      "text": "Hb 11.4 g/dL (نرمال: 13.5–17.5)، WBC 7,900/µL (نرمال: 4,000–11,000)، Plt 310,000/µL (نرمال: 150,000–400,000)، MCV 82 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 7 mg/L (نرمال: کمتر از 5)، ESR 32 mm/h (نرمال: 0–20)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 24 mg/dL (نرمال: 7–20)، Cr 1.1 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 96 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 13.2 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.6 g/dL",
++      "text": "Albumin 3.6 g/dL (نرمال: 3.5–5.0)، Total protein 6.5 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 22 ng/mL (نرمال: 24–336)، آهن سرم 44 µg/dL (نرمال: 60–170)، TIBC 392 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 11٪ (نرمال: 20–50) (الگوی کمبود آهن)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "H. pylori Urea Breath Test (UBT)",
+       "text": "مثبت (DOB 22‰)",
+@@ -4162,12 +4514,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 14.6 g/dL، WBC 7,100/µL، Plt 290,000/µL",
++      "text": "Hb 14.6 g/dL (نرمال: 13.5–17.5)، WBC 7,100/µL (نرمال: 4,000–11,000)، Plt 290,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 4 mg/L (نرمال: کمتر از 5)، ESR 10 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 142 mmol/L (نرمال: 135–145)، K 4.5 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 27 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 93 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 11.8 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.3 g/dL (نرمال: 3.5–5.0)، Total protein 7.0 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 64 ng/mL (نرمال: 24–336)، آهن سرم 96 µg/dL (نرمال: 60–170)، TIBC 352 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 27٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "H. pylori Urea Breath Test (UBT)",
+       "text": "مثبت (DOB 16‰)",
+@@ -4423,15 +4823,55 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 12.4 g/dL، MCV 79 fL، WBC 6,400/µL، Plt 330,000/µL",
++      "text": "Hb 12.4 g/dL (نرمال: 13.5–17.5)، WBC 6,400/µL (نرمال: 4,000–11,000)، Plt 330,000/µL (نرمال: 150,000–400,000)، MCV 79 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 3.4 mg/L (نرمال: کمتر از 5)، ESR 17 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 3.9 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 84 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 3.7 g/dL (نرمال: 3.5–5.0)، Total protein 6.3 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
+      {
+       "key": "Iron Studies",
+-      "text": "Ferritin 12 ng/mL (پایین)",
++      "text": "Ferritin 12 ng/mL (نرمال: 24–336)، آهن سرم 41 µg/dL (نرمال: 60–170)، TIBC 462 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 9٪ (نرمال: 20–50) (پایین؛ الگوی کمبود آهن)",
+       "abnormal": false,
+       "bank": [
+        "Iron Studies"
+@@ -4692,28 +5132,60 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 10.2 g/dL، MCV 76 fL، WBC 8,100/µL، Plt 380,000/µL",
++      "text": "Hb 10.2 g/dL (نرمال: 13.5–17.5)، WBC 8,100/µL (نرمال: 4,000–11,000)، Plt 380,000/µL (نرمال: 150,000–400,000)، MCV 76 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
+      {
+-      "key": "Iron Studies",
+-      "text": "Ferritin 9 ng/mL (کمبود آهن)",
++      "key": "CRP / ESR",
++      "text": "CRP 18 mg/L (نرمال: کمتر از 5)، ESR 52 mm/h (نرمال: 0–20)",
+       "abnormal": false,
+       "bank": [
+-       "Iron Studies"
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 19 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 91 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
+       ]
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.1 g/dL",
++      "text": "Albumin 3.1 g/dL (نرمال: 3.5–5.0)، Total protein 5.9 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 9 ng/mL (نرمال: 24–336)، آهن سرم 32 µg/dL (نرمال: 60–170)، TIBC 478 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 7٪ (نرمال: 20–50) (کمبود آهن)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Upper GI Endoscopy (EGD)",
+       "text": "توده زخمی-قارچی 5 cm در انحنای کوچک بدنه معده با حاشیه برجسته، نامنظم و شکننده",
+@@ -4961,12 +5433,68 @@
+        "Rebound Tenderness",
+        "CVA Tenderness"
+       ]
+-     }
+-    ],
+-    "hasSource": true
+-   },
+-   "inv": {
+-    "results": [
++     }
++    ],
++    "hasSource": true
++   },
++   "inv": {
++    "results": [
++     {
++      "key": "CBC",
++      "text": "Hb 13.0 g/dL (نرمال: 12.0–15.5)، WBC 6,100/µL (نرمال: 4,000–11,000)، Plt 254,000/µL (نرمال: 150,000–400,000)، MCV 94 fL (نرمال: 80–100)",
++      "abnormal": false,
++      "bank": [
++       "CBC"
++      ]
++     },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 2 mg/L (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–30)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 23 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 92 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.6 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.2 g/dL (نرمال: 3.5–5.0)، Total protein 7.0 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 58 ng/mL (نرمال: 11–307)، آهن سرم 78 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 23٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Hydrogen Breath Test",
+       "text": "هیدروژن ناشتا 6 ppm، افزایش به 34 ppm در دقیقه 60 (افزایش بیش از 20 ppm در 90 دقیقه، مثبت)",
+@@ -4990,14 +5518,6 @@
+       "bank": [
+        "Fecal Calprotectin"
+       ]
+-     },
+-     {
+-      "key": "Albumin & Total Protein",
+-      "text": "Albumin 4.2 g/dL",
+-      "abnormal": false,
+-      "bank": [
+-       "Albumin & Total Protein"
+-      ]
+      }
+     ],
+     "hasSource": true,
+@@ -5230,7 +5750,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 11.8 g/dL، WBC 11,200/µL، Plt 460,000/µL",
++      "text": "Hb 11.8 g/dL (نرمال: 13.5–17.5)، WBC 11,200/µL (نرمال: 4,000–11,000)، Plt 460,000/µL (نرمال: 150,000–400,000)، MCV 79 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -5238,20 +5758,52 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 38 mg/L، ESR 42 mm/h",
++      "text": "CRP 38 mg/L (نرمال: کمتر از 5)، ESR 42 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.7–1.3)، Na 137 mmol/L (نرمال: 135–145)، K 3.7 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 94 mg/dL (نرمال: کمتر از 140)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 13.3 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.4 g/dL",
++      "text": "Albumin 3.4 g/dL (نرمال: 3.5–5.0)، Total protein 6.9 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 38 ng/mL (نرمال: 24–336)، آهن سرم 34 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 11٪ (نرمال: 20–50) (الگوی مختلط کمبود آهن و التهاب مزمن)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Stool Culture",
+       "text": "منفی",
+@@ -5531,7 +6083,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 12.4 g/dL، WBC 10,800/µL، Plt 410,000/µL",
++      "text": "Hb 12.4 g/dL (نرمال: 13.5–17.5)، WBC 10,800/µL (نرمال: 4,000–11,000)، Plt 410,000/µL (نرمال: 150,000–400,000)، MCV 82 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -5539,20 +6091,52 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 22 mg/L، ESR 34 mm/h",
++      "text": "CRP 22 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 3.8 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 91 mg/dL (نرمال: کمتر از 140)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.8 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.8 g/dL",
++      "text": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.8 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 26 ng/mL (نرمال: 24–336)، آهن سرم 46 µg/dL (نرمال: 60–170)، TIBC 385 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 12٪ (نرمال: 20–50) (الگوی کمبود آهن)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Stool Culture",
+       "text": "منفی",
+@@ -5832,7 +6416,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 13.4 g/dL، WBC 6,900/µL، Plt 285,000/µL (طبیعی)",
++      "text": "Hb 13.4 g/dL (نرمال: 12.0–15.5)، WBC 6,900/µL (نرمال: 4,000–11,000)، Plt 285,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -5840,12 +6424,52 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP کمتر از 3 mg/L، ESR 8 mm/h (طبیعی)",
++      "text": "CRP کمتر از 3 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–20)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 86 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 11.7 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.3 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 41 ng/mL (نرمال: 11–307)، آهن سرم 84 µg/dL (نرمال: 60–170)، TIBC 355 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 24٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Celiac Serology",
+       "text": "tTG-IgA 2 U/mL (منفی)",
+@@ -6093,7 +6717,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 14,800/µL (نوتروفیل 82٪)، Hb 14.9 g/dL، Plt 268,000/µL",
++      "text": "Hb 14.9 g/dL (نرمال: 13.5–17.5)، WBC 14,800/µL (نرمال: 4,000–11,000)، Plt 268,000/µL (نرمال: 150,000–400,000)، MCV 88 fL (نرمال: 80–100)، نوتروفیل 82٪ (نرمال: 40–70٪)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -6101,12 +6725,52 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 48 mg/L",
++      "text": "CRP 48 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 16 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 108 mg/dL (نرمال: کمتر از 140)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.5 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 104 ng/mL (نرمال: 24–336)، آهن سرم 71 µg/dL (نرمال: 60–170)، TIBC 335 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 21٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Abdominal Ultrasound",
+       "text": "ساختار لوله‌ای کورمانند غیرقابل فشردن در RLQ، قطر 9 mm، مایع اطراف آپاندیس و افزایش خون‌رسانی. بدون آبسه",
+@@ -6346,15 +7010,39 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 4,600/µL، Hb 14.2 g/dL، Plt 210,000/µL",
++      "text": "Hb 14.2 g/dL (نرمال: 13.5–17.5)، WBC 4,600/µL (نرمال: 4,000–11,000)، Plt 210,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 6 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 11 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 79 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.2",
++      "text": "PT 14.5 s (نرمال: 11.0–13.5)، INR 1.2 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+@@ -6362,12 +7050,20 @@
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 4.0 g/dL",
++      "text": "Albumin 4.0 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 412 ng/mL (نرمال: 24–336)، آهن سرم 142 µg/dL (نرمال: 60–170)، TIBC 292 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 49٪ (نرمال: 20–50) (افزایش فریتین هم‌خوان با آسیب هپاتوسلولار)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 1,450 U/L، ALT 1,820 U/L، ALP 190 U/L، Total bilirubin 7.8 mg/dL، Direct 5.2 mg/dL",
+@@ -6621,9 +7317,41 @@
+    },
+    "inv": {
+     "results": [
++     {
++      "key": "CBC",
++      "text": "Hb 12.8 g/dL (نرمال: 12.0–15.5)، WBC 5,200/µL (نرمال: 4,000–11,000)، Plt 232,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "abnormal": false,
++      "bank": [
++       "CBC"
++      ]
++     },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 4 mg/L (نرمال: کمتر از 5)، ESR 18 mm/h (نرمال: 0–20)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 10 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 81 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.1",
++      "text": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+@@ -6631,12 +7359,20 @@
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.9 g/dL",
++      "text": "Albumin 3.9 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 236 ng/mL (نرمال: 11–307)، آهن سرم 124 µg/dL (نرمال: 60–170)، TIBC 301 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 41٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 1,120 U/L، ALT 1,540 U/L، ALP 160 U/L، Total bilirubin 2.1 mg/dL، Direct 1.3 mg/dL",
+@@ -6892,15 +7628,39 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Plt 168,000/µL، Hb 13.6 g/dL (طبیعی)",
++      "text": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 5,800/µL (نرمال: 4,000–11,000)، Plt 168,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–30)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 102 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.0",
++      "text": "PT 12.1 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+@@ -6908,12 +7668,20 @@
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 4.1 g/dL",
++      "text": "Albumin 4.1 g/dL (نرمال: 3.5–5.0)، Total protein 7.6 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 142 ng/mL (نرمال: 11–307)، آهن سرم 112 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 35٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "ALT 92 U/L، AST 78 U/L، ALP 105 U/L، Total bilirubin 0.8 mg/dL",
+@@ -7177,34 +7945,58 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 11.0 g/dL، MCV 104 fL (ماکروسیتوز)، WBC 7,800/µL، Plt 92,000/µL",
++      "text": "Hb 11.0 g/dL (نرمال: 13.5–17.5)، WBC 7,800/µL (نرمال: 4,000–11,000)، Plt 92,000/µL (نرمال: 150,000–400,000)، MCV 104 fL (نرمال: 80–100) (ماکروسیتوز، ترومبوسیتوپنی)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 11 mg/L (نرمال: کمتر از 5)، ESR 25 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 16 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 131 mmol/L (نرمال: 135–145)، K 3.8 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 88 mg/dL (نرمال: کمتر از 140)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.6",
++      "text": "PT 19.5 s (نرمال: 11.0–13.5)، INR 1.6 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+       ]
+      },
+      {
+-      "key": "Renal Function & Electrolytes",
+-      "text": "Cr 1.0 mg/dL، BUN 16 mg/dL، Na 131 mmol/L، K 3.8 mmol/L",
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 2.7 g/dL (نرمال: 3.5–5.0)، Total protein 6.9 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+-       "Renal Function & Electrolytes"
++       "Albumin & Total Protein"
+       ]
+      },
+      {
+-      "key": "Albumin & Total Protein",
+-      "text": "Albumin 2.7 g/dL",
++      "key": "Iron Studies",
++      "text": "Ferritin 548 ng/mL (نرمال: 24–336)، آهن سرم 128 µg/dL (نرمال: 60–170)، TIBC 246 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 52٪ (نرمال: 20–50) (افزایش فریتین و اشباع ترانسفرین هم‌خوان با بیماری کبدی الکلی)",
+       "abnormal": false,
+       "bank": [
+-       "Albumin & Total Protein"
++       "Iron Studies"
+       ]
+      },
+      {
+@@ -7462,23 +8254,55 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 14.8 g/dL، Plt 224,000/µL (طبیعی)",
++      "text": "Hb 14.8 g/dL (نرمال: 13.5–17.5)، WBC 7,200/µL (نرمال: 4,000–11,000)، Plt 224,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 5.8 mg/L (نرمال: کمتر از 5)، ESR 12 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
+      {
+       "key": "Blood Glucose",
+-      "text": "ناشتا 118 mg/dL",
++      "text": "گلوکز ناشتا 118 mg/dL (نرمال: 70–99) (بالاتر از طبیعی)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
+      {
+       "key": "Iron Studies",
+-      "text": "Ferritin 420 ng/mL (بالا)، اشباع ترانسفرین 28٪ (طبیعی)",
++      "text": "Ferritin 420 ng/mL (نرمال: 24–336)، آهن سرم 92 µg/dL (نرمال: 60–170)، TIBC 330 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 28٪ (نرمال: 20–50) (فریتین بالا با اشباع ترانسفرین طبیعی)",
+       "abnormal": false,
+       "bank": [
+        "Iron Studies"
+@@ -7763,23 +8587,23 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 13,200/µL، Hb 13.0 g/dL، Plt 120,000/µL",
++      "text": "Hb 13.0 g/dL (نرمال: 13.5–17.5)، WBC 13,200/µL (نرمال: 4,000–11,000)، Plt 120,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
+      {
+-      "key": "PT/INR",
+-      "text": "INR 4.2",
++      "key": "CRP / ESR",
++      "text": "CRP 34 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+-       "PT/INR"
++       "CRP / ESR"
+       ]
+      },
+      {
+       "key": "Renal Function & Electrolytes",
+-      "text": "Cr 1.9 mg/dL، BUN 34 mg/dL، Na 132 mmol/L، K 3.4 mmol/L",
++      "text": "BUN 34 mg/dL (نرمال: 7–20)، Cr 1.9 mg/dL (نرمال: 0.7–1.3)، Na 132 mmol/L (نرمال: 135–145)، K 3.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 18 mmol/L (نرمال: 22–29)",
+       "abnormal": false,
+       "bank": [
+        "Renal Function & Electrolytes"
+@@ -7787,20 +8611,36 @@
+      },
+      {
+       "key": "Blood Glucose",
+-      "text": "52 mg/dL (هیپوگلیسمی)",
++      "text": "گلوکز تصادفی 52 mg/dL (نرمال: کمتر از 140) (هیپوگلیسمی)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 51.2 s (نرمال: 11.0–13.5)، INR 4.2 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.0 g/dL",
++      "text": "Albumin 3.0 g/dL (نرمال: 3.5–5.0)، Total protein 5.9 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 1,860 ng/mL (نرمال: 24–336)، آهن سرم 176 µg/dL (نرمال: 60–170)، TIBC 238 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 74٪ (نرمال: 20–50) (افزایش شدید فریتین هم‌خوان با نکروز هپاتوسلولار)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 5,200 U/L، ALT 4,800 U/L، ALP 120 U/L، Total bilirubin 6.5 mg/dL",
+@@ -8088,15 +8928,39 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "طبیعی (Hb 13.2 g/dL، Plt 265,000/µL)",
++      "text": "Hb 13.2 g/dL (نرمال: 12.0–15.5)، WBC 6,400/µL (نرمال: 4,000–11,000)، Plt 265,000/µL (نرمال: 150,000–400,000)، MCV 92 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 38 mm/h (نرمال: 0–30)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 94 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.0",
++      "text": "PT 11.9 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+@@ -8104,12 +8968,20 @@
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 4.2 g/dL",
++      "text": "Albumin 4.2 g/dL (نرمال: 3.5–5.0)، Total protein 7.9 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 96 ng/mL (نرمال: 11–307)، آهن سرم 90 µg/dL (نرمال: 60–170)، TIBC 345 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 26٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "ALP 520 U/L، ALT 64 U/L، AST 58 U/L، Total bilirubin 1.0 mg/dL",
+@@ -8373,15 +9245,39 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "طبیعی (Hb 13.8 g/dL، Plt 240,000/µL)",
++      "text": "Hb 13.8 g/dL (نرمال: 13.5–17.5)، WBC 6,900/µL (نرمال: 4,000–11,000)، Plt 240,000/µL (نرمال: 150,000–400,000)، MCV 86 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 7 mg/L (نرمال: کمتر از 5)، ESR 17 mm/h (نرمال: 0–15)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 13 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 88 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.0",
++      "text": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+@@ -8389,12 +9285,20 @@
+      },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 4.1 g/dL",
++      "text": "Albumin 4.1 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 44 ng/mL (نرمال: 24–336)، آهن سرم 74 µg/dL (نرمال: 60–170)، TIBC 368 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 20٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "ALP 480 U/L، ALT 88 U/L، AST 72 U/L، Total bilirubin 1.2 mg/dL",
+@@ -8666,7 +9570,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 9,800/µL، Hb 13.6 g/dL",
++      "text": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 9,800/µL (نرمال: 4,000–11,000)، Plt 296,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -8674,20 +9578,52 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 8 mg/L",
++      "text": "CRP 8 mg/L (نرمال: کمتر از 5)، ESR 26 mm/h (نرمال: 0–20)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 106 mg/dL (نرمال: کمتر از 140)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.1",
++      "text": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+       ]
+      },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.0 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 88 ng/mL (نرمال: 11–307)، آهن سرم 74 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 22٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "ALP 380 U/L، AST 140 U/L، ALT 180 U/L، Total bilirubin 4.6 mg/dL، Direct 3.4 mg/dL",
+@@ -8959,7 +9895,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 15,800/µL، Hb 15.8 g/dL (تغلیظ خون)، Plt 310,000/µL",
++      "text": "Hb 15.8 g/dL (نرمال: 13.5–17.5)، WBC 15,800/µL (نرمال: 4,000–11,000)، Plt 310,000/µL (نرمال: 150,000–400,000)، MCV 95 fL (نرمال: 80–100) (تغلیظ خون)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -8967,7 +9903,7 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 112 mg/L",
++      "text": "CRP 112 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–15)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+@@ -8975,7 +9911,7 @@
+      },
+      {
+       "key": "Renal Function & Electrolytes",
+-      "text": "BUN 28 mg/dL، Cr 1.3 mg/dL، Na 134 mmol/L، K 3.6 mmol/L",
++      "text": "BUN 28 mg/dL (نرمال: 7–20)، Cr 1.3 mg/dL (نرمال: 0.7–1.3)، Na 134 mmol/L (نرمال: 135–145)، K 3.6 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 21 mmol/L (نرمال: 22–29)، کلسیم 7.9 mg/dL (نرمال: 8.5–10.5)",
+       "abnormal": false,
+       "bank": [
+        "Renal Function & Electrolytes"
+@@ -8983,20 +9919,36 @@
+      },
+      {
+       "key": "Blood Glucose",
+-      "text": "186 mg/dL",
++      "text": "گلوکز تصادفی 186 mg/dL (نرمال: کمتر از 140)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 13.6 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
+      {
+       "key": "Albumin & Total Protein",
+-      "text": "Albumin 3.4 g/dL",
++      "text": "Albumin 3.4 g/dL (نرمال: 3.5–5.0)، Total protein 6.2 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+        "Albumin & Total Protein"
+       ]
+      },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 312 ng/mL (نرمال: 24–336)، آهن سرم 54 µg/dL (نرمال: 60–170)، TIBC 265 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 20٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 96 U/L، ALT 52 U/L، ALP 118 U/L، Total bilirubin 1.4 mg/dL",
+@@ -9268,7 +10220,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 19,500/µL (نوتروفیل 88٪)، Hb 13.0 g/dL، Plt 180,000/µL",
++      "text": "Hb 13.0 g/dL (نرمال: 12.0–15.5)، WBC 19,500/µL (نرمال: 4,000–11,000)، Plt 180,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)، نوتروفیل 88٪ (نرمال: 40–70٪)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -9276,26 +10228,50 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 165 mg/L",
++      "text": "CRP 165 mg/L (نرمال: کمتر از 5)، ESR 58 mm/h (نرمال: 0–30)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+       ]
+      },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 30 mg/dL (نرمال: 7–20)، Cr 1.4 mg/dL (نرمال: 0.6–1.1)، Na 134 mmol/L (نرمال: 135–145)، K 3.9 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 20 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز تصادفی 152 mg/dL (نرمال: کمتر از 140) (هیپرگلیسمی استرسی)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
+      {
+       "key": "PT/INR",
+-      "text": "INR 1.3",
++      "text": "PT 15.9 s (نرمال: 11.0–13.5)، INR 1.3 (نرمال: 0.8–1.2)",
+       "abnormal": false,
+       "bank": [
+        "PT/INR"
+       ]
+      },
+      {
+-      "key": "Renal Function & Electrolytes",
+-      "text": "Cr 1.4 mg/dL، BUN 30 mg/dL، Na 134 mmol/L، K 3.9 mmol/L",
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 3.2 g/dL (نرمال: 3.5–5.0)، Total protein 6.4 g/dL (نرمال: 6.0–8.3)",
+       "abnormal": false,
+       "bank": [
+-       "Renal Function & Electrolytes"
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 486 ng/mL (نرمال: 11–307)، آهن سرم 28 µg/dL (نرمال: 60–170)، TIBC 212 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 13٪ (نرمال: 20–50) (الگوی التهاب حاد)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
+       ]
+      },
+      {
+@@ -9569,15 +10545,55 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 9.6 g/dL، MCV 72 fL، WBC 8,400/µL، Plt 420,000/µL",
++      "text": "Hb 9.6 g/dL (نرمال: 13.5–17.5)، WBC 8,400/µL (نرمال: 4,000–11,000)، Plt 420,000/µL (نرمال: 150,000–400,000)، MCV 72 fL (نرمال: 80–100) (کم‌خونی میکروسیتیک؛ ترومبوسیتوز واکنشی)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
++     {
++      "key": "CRP / ESR",
++      "text": "CRP 14 mg/L (نرمال: کمتر از 5)، ESR 46 mm/h (نرمال: 0–20)",
++      "abnormal": false,
++      "bank": [
++       "CRP / ESR"
++      ]
++     },
++     {
++      "key": "Renal Function & Electrolytes",
++      "text": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "abnormal": false,
++      "bank": [
++       "Renal Function & Electrolytes"
++      ]
++     },
++     {
++      "key": "Blood Glucose",
++      "text": "گلوکز ناشتا 102 mg/dL (نرمال: 70–99)",
++      "abnormal": false,
++      "bank": [
++       "Blood Glucose"
++      ]
++     },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.7 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
+      {
+       "key": "Iron Studies",
+-      "text": "Ferritin 8 ng/mL، آهن سرم پایین (کمبود آهن)",
++      "text": "Ferritin 8 ng/mL (نرمال: 24–336)، آهن سرم 24 µg/dL (نرمال: 60–170)، TIBC 486 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 5٪ (نرمال: 20–50) (کمبود آهن)",
+       "abnormal": false,
+       "bank": [
+        "Iron Studies"
+@@ -9846,7 +10862,7 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "WBC 12,000/µL، Hb 12.5 g/dL (تغلیظ خون)، Plt 380,000/µL",
++      "text": "Hb 12.5 g/dL (نرمال: 10.5–13.5)، WBC 12,000/µL (نرمال: 6,000–17,000)، Plt 380,000/µL (نرمال: 150,000–450,000)، MCV 78 fL (نرمال: 72–86) (Hb: تغلیظ خون)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+@@ -9854,7 +10870,7 @@
+      },
+      {
+       "key": "CRP / ESR",
+-      "text": "CRP 12 mg/L",
++      "text": "CRP 12 mg/L (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–10)",
+       "abnormal": false,
+       "bank": [
+        "CRP / ESR"
+@@ -9862,7 +10878,7 @@
+      },
+      {
+       "key": "Renal Function & Electrolytes",
+-      "text": "Na 134 mmol/L، K 3.1 mmol/L، بی‌کربنات 14 mmol/L، BUN 38 mg/dL، Cr 0.6 mg/dL (بالا برای سن)",
++      "text": "BUN 38 mg/dL (نرمال: 5–18)، Cr 0.6 mg/dL (نرمال: 0.2–0.4) (بالا برای سن)، Na 134 mmol/L (نرمال: 135–145)، K 3.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 14 mmol/L (نرمال: 20–28)، Cl 109 mmol/L (نرمال: 98–107)",
+       "abnormal": false,
+       "bank": [
+        "Renal Function & Electrolytes"
+@@ -9870,12 +10886,36 @@
+      },
+      {
+       "key": "Blood Glucose",
+-      "text": "58 mg/dL (پایین)",
++      "text": "گلوکز تصادفی 58 mg/dL (نرمال: 60–100) (پایین)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.0 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 4.6 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.0)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 28 ng/mL (نرمال: 10–60)، آهن سرم 62 µg/dL (نرمال: 50–120)، TIBC 330 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 19٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Stool Analysis",
+       "text": "آبکی، بدون خون و مخاط، WBC و RBC ناچیز",
+@@ -10123,23 +11163,23 @@
+     "results": [
+      {
+       "key": "CBC",
+-      "text": "Hb 11.4 g/dL، WBC 9,200/µL، Plt 245,000/µL",
++      "text": "Hb 11.4 g/dL (نرمال: 11.0–14.0)، WBC 9,200/µL (نرمال: 5,700–13,600)، Plt 245,000/µL (نرمال: 150,000–400,000)، MCV 86 fL (نرمال: 80–100)",
+       "abnormal": false,
+       "bank": [
+        "CBC"
+       ]
+      },
+      {
+-      "key": "PT/INR",
+-      "text": "INR 1.0",
++      "key": "CRP / ESR",
++      "text": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 24 mm/h (نرمال: 0–20؛ در بارداری تا ≈40 قابل قبول)",
+       "abnormal": false,
+       "bank": [
+-       "PT/INR"
++       "CRP / ESR"
+       ]
+      },
+      {
+       "key": "Renal Function & Electrolytes",
+-      "text": "BUN 22 mg/dL، Cr 0.5 mg/dL، Na 134 mmol/L، K 3.2 mmol/L، بی‌کربنات 29 mmol/L",
++      "text": "BUN 22 mg/dL (نرمال: 7–20)، Cr 0.5 mg/dL (نرمال: 0.4–0.8)، Na 134 mmol/L (نرمال: 135–145)، K 3.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 29 mmol/L (نرمال: 22–29)، Cl 93 mmol/L (نرمال: 98–107)",
+       "abnormal": false,
+       "bank": [
+        "Renal Function & Electrolytes"
+@@ -10147,12 +11187,36 @@
+      },
+      {
+       "key": "Blood Glucose",
+-      "text": "82 mg/dL",
++      "text": "گلوکز تصادفی 82 mg/dL (نرمال: کمتر از 140)",
+       "abnormal": false,
+       "bank": [
+        "Blood Glucose"
+       ]
+      },
++     {
++      "key": "PT/INR",
++      "text": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "abnormal": false,
++      "bank": [
++       "PT/INR"
++      ]
++     },
++     {
++      "key": "Albumin & Total Protein",
++      "text": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.5 g/dL (نرمال: 6.0–8.3)",
++      "abnormal": false,
++      "bank": [
++       "Albumin & Total Protein"
++      ]
++     },
++     {
++      "key": "Iron Studies",
++      "text": "Ferritin 34 ng/mL (نرمال: 11–307)، آهن سرم 72 µg/dL (نرمال: 60–170)، TIBC 395 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 18٪ (نرمال: 20–50)",
++      "abnormal": false,
++      "bank": [
++       "Iron Studies"
++      ]
++     },
+      {
+       "key": "Liver Function Tests (LFTs)",
+       "text": "AST 24 U/L، ALT 20 U/L، Total bilirubin 0.6 mg/dL (طبیعی)",
+@@ -14632,139 +15696,139 @@
+  ],
+  "sourceStatus": {
+   "GI/index": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\index.json",
++   "file": "gi_cases/SONIC_GI_Cases/index.json",
+    "found": true
+   },
+   "GI/case 1": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\01_gi-achalasia.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/01_gi-achalasia.json",
+    "found": true
+   },
+   "GI/case 2": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\02_gi-gerd.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/02_gi-gerd.json",
+    "found": true
+   },
+   "GI/case 3": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\03_gi-barrett-esophagus.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/03_gi-barrett-esophagus.json",
+    "found": true
+   },
+   "GI/case 4": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\04_gi-eosinophilic-esophagitis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/04_gi-eosinophilic-esophagitis.json",
+    "found": true
+   },
+   "GI/case 5": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\05_gi-esophageal-varices.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/05_gi-esophageal-varices.json",
+    "found": true
+   },
+   "GI/case 6": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\06_gi-esophageal-adenocarcinoma.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/06_gi-esophageal-adenocarcinoma.json",
+    "found": true
+   },
+   "GI/case 7": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\07_gi-h-pylori-gastritis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/07_gi-h-pylori-gastritis.json",
+    "found": true
+   },
+   "GI/case 8": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\08_gi-gastric-ulcer.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/08_gi-gastric-ulcer.json",
+    "found": true
+   },
+   "GI/case 9": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\09_gi-duodenal-ulcer.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/09_gi-duodenal-ulcer.json",
+    "found": true
+   },
+   "GI/case 10": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\10_gi-celiac-disease.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/10_gi-celiac-disease.json",
+    "found": true
+   },
+   "GI/case 11": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\11_gi-gastric-cancer.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/11_gi-gastric-cancer.json",
+    "found": true
+   },
+   "GI/case 12": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\12_gi-sibo.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/12_gi-sibo.json",
+    "found": true
+   },
+   "GI/case 13": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\13_gi-crohn-disease.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/13_gi-crohn-disease.json",
+    "found": true
+   },
+   "GI/case 14": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\14_gi-ulcerative-colitis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/14_gi-ulcerative-colitis.json",
+    "found": true
+   },
+   "GI/case 15": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\15_gi-ibs.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/15_gi-ibs.json",
+    "found": true
+   },
+   "GI/case 16": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\16_gi-acute-appendicitis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/16_gi-acute-appendicitis.json",
+    "found": true
+   },
+   "GI/case 17": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\17_gi-hepatitis-a.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/17_gi-hepatitis-a.json",
+    "found": true
+   },
+   "GI/case 18": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\18_gi-acute-hepatitis-b.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/18_gi-acute-hepatitis-b.json",
+    "found": true
+   },
+   "GI/case 19": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\19_gi-chronic-hepatitis-c.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/19_gi-chronic-hepatitis-c.json",
+    "found": true
+   },
+   "GI/case 20": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\20_gi-alcohol-associated-liver-disease.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/20_gi-alcohol-associated-liver-disease.json",
+    "found": true
+   },
+   "GI/case 21": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\21_gi-mash.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/21_gi-mash.json",
+    "found": true
+   },
+   "GI/case 22": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\22_gi-acute-liver-failure.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/22_gi-acute-liver-failure.json",
+    "found": true
+   },
+   "GI/case 23": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\23_gi-primary-biliary-cholangitis-pbc.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/23_gi-primary-biliary-cholangitis-pbc.json",
+    "found": true
+   },
+   "GI/case 24": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\24_gi-primary-sclerosing-cholangitis-psc.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/24_gi-primary-sclerosing-cholangitis-psc.json",
+    "found": true
+   },
+   "GI/case 25": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\25_gi-choledocholithiasis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/25_gi-choledocholithiasis.json",
+    "found": true
+   },
+   "GI/case 26": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\26_gi-acute-alcoholic-pancreatitis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/26_gi-acute-alcoholic-pancreatitis.json",
+    "found": true
+   },
+   "GI/case 27": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\27_gi-acute-cholangitis.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/27_gi-acute-cholangitis.json",
+    "found": true
+   },
+   "GI/case 28": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\28_gi-rectal-cancer.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/28_gi-rectal-cancer.json",
+    "found": true
+   },
+   "GI/case 29": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\29_gi-acute-gastroenteritis-with-dehydration.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/29_gi-acute-gastroenteritis-with-dehydration.json",
+    "found": true
+   },
+   "GI/case 30": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\cases\\30_gi-mallory-weiss-syndrome.json",
++   "file": "gi_cases/SONIC_GI_Cases/cases/30_gi-mallory-weiss-syndrome.json",
+    "found": true
+   },
+   "GI/historyBank": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\banks\\history_questions.json",
++   "file": "gi_cases/SONIC_GI_Cases/banks/history_questions.json",
+    "found": true
+   },
+   "GI/peBank": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\banks\\physical_examination_bank.json",
++   "file": "gi_cases/SONIC_GI_Cases/banks/physical_examination_bank.json",
+    "found": true
+   },
+   "GI/invBank": {
+-   "file": "gi_cases\\SONIC_GI_Cases\\banks\\investigations_bank.json",
++   "file": "gi_cases/SONIC_GI_Cases/banks/investigations_bank.json",
+    "found": true
+   },
+   "Rheumatology/scenario": {
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/01_gi-achalasia.json b/data/source/gi_cases/SONIC_GI_Cases/cases/01_gi-achalasia.json
+index 04013d8..6a18ae9 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/01_gi-achalasia.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/01_gi-achalasia.json
+@@ -329,6 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
++      "CBC": "Hb 13.1 g/dL (نرمال: 12.0–15.5)، WBC 6,300/µL (نرمال: 4,000–11,000)، Plt 248,000/µL (نرمال: 150,000–400,000)، MCV 88 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 2 mg/L (نرمال: کمتر از 5)، ESR 11 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 13 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 87 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.3 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.3 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 46 ng/mL (نرمال: 11–307)، آهن سرم 92 µg/dL (نرمال: 60–170)، TIBC 331 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 28٪ (نرمال: 20–50)",
+       "Esophageal Manometry (HRM)": "IRP = 28 mmHg (طبیعی کمتر از ۱۵)، فقدان پریستالسیس در ۱۰۰٪ بلع‌ها، فشار پان‌ازوفاژیال (achalasia type II)",
+       "Timed Barium Esophagram": "ستون باریم در ۵ دقیقه ۸ سانتی‌متر. مری متسع با تنگی انتهایی به شکل منقار پرنده (bird-beak)",
+       "Upper GI Endoscopy (EGD)": "باقی‌مانده غذا و ترشحات در مری، LES منقبض ولی عبور اسکوپ ممکن. بدون توده یا تنگی ارگانیک"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/02_gi-gerd.json b/data/source/gi_cases/SONIC_GI_Cases/cases/02_gi-gerd.json
+index 34811a9..9df2268 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/02_gi-gerd.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/02_gi-gerd.json
+@@ -329,6 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
++      "CBC": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 5,900/µL (نرمال: 4,000–11,000)، Plt 271,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 1.8 mg/L (نرمال: کمتر از 5)، ESR 9 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 11 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 91 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 11.6 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.5 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 68 ng/mL (نرمال: 11–307)، آهن سرم 105 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 33٪ (نرمال: 20–50)",
+       "Esophageal pH Monitoring": "زمان مواجهه با اسید 8.2٪ (طبیعی کمتر از ۴٪)، DeMeester score = 24 (طبیعی کمتر از ۱۴.۷)",
+       "Upper GI Endoscopy (EGD)": "ازوفاژیت خفیف LA grade A. بدون Barrett، بدون تنگی"
+     },
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/03_gi-barrett-esophagus.json b/data/source/gi_cases/SONIC_GI_Cases/cases/03_gi-barrett-esophagus.json
+index 20468fe..bc1607f 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/03_gi-barrett-esophagus.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/03_gi-barrett-esophagus.json
+@@ -329,6 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
++      "CBC": "Hb 15.2 g/dL (نرمال: 13.5–17.5)، WBC 7,400/µL (نرمال: 4,000–11,000)، Plt 256,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 6.2 mg/L (خفیف بالا؛ هم‌خوان با چاقی) (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 141 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 97 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.8 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.3 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 188 ng/mL (نرمال: 24–336)، آهن سرم 88 µg/dL (نرمال: 60–170)، TIBC 346 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 25٪ (نرمال: 20–50)",
+       "Upper GI Endoscopy (EGD)": "مخاط سالمونی در مری دیستال به‌صورت زبانه‌ای، Prague C2M4. فتق هیاتال کوچک (۲ سانتی‌متر). بدون ندول یا زخم",
+       "Esophageal Biopsy": "متاپلازی روده‌ای با سلول‌های گابلت. بدون دیسپلازی"
+     },
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/04_gi-eosinophilic-esophagitis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/04_gi-eosinophilic-esophagitis.json
+index 0335feb..2860ab0 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/04_gi-eosinophilic-esophagitis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/04_gi-eosinophilic-esophagitis.json
+@@ -329,7 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 7,600/µL، Hb 14.8 g/dL، Plt 262,000/µL، ائوزینوفیل 7٪ (مطلق 530/µL، خفیف بالا)",
++      "CBC": "Hb 14.8 g/dL (نرمال: 13.5–17.5)، WBC 7,600/µL (نرمال: 4,000–11,000)، Plt 262,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)، ائوزینوفیل 7٪ (مطلق 530/µL؛ نرمال: کمتر از 500/µL، خفیف بالا)",
++      "CRP / ESR": "CRP 2.4 mg/L (نرمال: کمتر از 5)، ESR 7 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 141 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 90 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.1 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.6 g/dL (نرمال: 3.5–5.0)، Total protein 7.5 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 112 ng/mL (نرمال: 24–336)، آهن سرم 98 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 29٪ (نرمال: 20–50)",
+       "Upper GI Endoscopy (EGD)": "شیارهای طولی، حلقه‌های متعدد هم‌مرکز (trachealization)، اگزودای سفید، تنگی خفیف لومن. بدون ازوفاژیت اروزیو",
+       "Esophageal Biopsy": "ائوزینوفیل 38 در هر HPF (حداکثر)، در بیوپسی‌های پروگزیمال و دیستال. میکروآبسه ائوزینوفیلی و فیبروز لامینا پروپریا"
+     },
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/05_gi-esophageal-varices.json b/data/source/gi_cases/SONIC_GI_Cases/cases/05_gi-esophageal-varices.json
+index 1be02f4..1bac174 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/05_gi-esophageal-varices.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/05_gi-esophageal-varices.json
+@@ -329,11 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 6.8 g/dL، WBC 9,500/µL، Plt 78,000/µL (ترومبوسیتوپنی)، MCV 91 fL",
+-      "PT/INR": "INR 1.9",
+-      "Renal Function & Electrolytes": "BUN 48 mg/dL، Cr 1.3 mg/dL، Na 133 mmol/L، K 4.0 mmol/L",
+-      "Blood Glucose": "118 mg/dL",
+-      "Albumin & Total Protein": "Albumin 2.6 g/dL، Total protein 5.8 g/dL",
++      "CBC": "Hb 6.8 g/dL (نرمال: 13.5–17.5)، WBC 9,500/µL (نرمال: 4,000–11,000)، Plt 78,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100) (ترومبوسیتوپنی)",
++      "CRP / ESR": "CRP 14 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 48 mg/dL (نرمال: 7–20)، Cr 1.3 mg/dL (نرمال: 0.7–1.3)، Na 133 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 20 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 118 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 23.2 s (نرمال: 11.0–13.5)، INR 1.9 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 2.6 g/dL (نرمال: 3.5–5.0)، Total protein 5.8 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 214 ng/mL (نرمال: 24–336)، آهن سرم 54 µg/dL (نرمال: 60–170)، TIBC 262 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 21٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "AST 78 U/L، ALT 42 U/L، ALP 130 U/L، Total bilirubin 3.2 mg/dL، Direct 1.4 mg/dL",
+       "Viral Hepatitis Panel": "Anti-HCV مثبت، HBsAg منفی، Anti-HBc منفی، Anti-HAV IgM منفی",
+       "Serum Ammonia": "85 µmol/L (بالا)",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/06_gi-esophageal-adenocarcinoma.json b/data/source/gi_cases/SONIC_GI_Cases/cases/06_gi-esophageal-adenocarcinoma.json
+index b1ad8f6..4b8c076 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/06_gi-esophageal-adenocarcinoma.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/06_gi-esophageal-adenocarcinoma.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 11.8 g/dL، MCV 78 fL، WBC 7,200/µL، Plt 340,000/µL",
+-      "Iron Studies": "Ferritin 14 ng/mL، آهن سرم پایین، TIBC بالا (الگوی کمبود آهن)",
+-      "Albumin & Total Protein": "Albumin 3.5 g/dL",
++      "CBC": "Hb 11.8 g/dL (نرمال: 13.5–17.5)، WBC 7,200/µL (نرمال: 4,000–11,000)، Plt 340,000/µL (نرمال: 150,000–400,000)، MCV 78 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 9 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 17 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 94 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.7 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.5 g/dL (نرمال: 3.5–5.0)، Total protein 6.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 14 ng/mL (نرمال: 24–336)، آهن سرم 38 µg/dL (نرمال: 60–170)، TIBC 468 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 8٪ (نرمال: 20–50) (الگوی کمبود آهن)",
+       "Timed Barium Esophagram": "تنگی نامنظم و کوتاه مری دیستال به شکل apple-core با اتساع پروگزیمال و تأخیر خروج باریم",
+       "Upper GI Endoscopy (EGD)": "توده زخمی و ناهموار محیطی در مری دیستال (حدود 34 تا 38 cm از دندان‌ها)، اسکوپ با دشواری رد می‌شود",
+       "Esophageal Biopsy": "آدنوکارسینوم با تمایز متوسط. زمینه متاپلازی روده‌ای",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/07_gi-h-pylori-gastritis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/07_gi-h-pylori-gastritis.json
+index 357c626..690bbb0 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/07_gi-h-pylori-gastritis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/07_gi-h-pylori-gastritis.json
+@@ -329,7 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 14.4 g/dL، WBC 6,800/µL، Plt 275,000/µL",
++      "CBC": "Hb 14.4 g/dL (نرمال: 13.5–17.5)، WBC 6,800/µL (نرمال: 4,000–11,000)، Plt 275,000/µL (نرمال: 150,000–400,000)، MCV 87 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 3.1 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 27 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 89 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 78 ng/mL (نرمال: 24–336)، آهن سرم 85 µg/dL (نرمال: 60–170)، TIBC 360 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 24٪ (نرمال: 20–50)",
+       "H. pylori Urea Breath Test (UBT)": "مثبت (DOB 18‰، آستانه 4‰)",
+       "H. pylori Stool Antigen Test": "مثبت",
+       "Upper GI Endoscopy (EGD)": "اریتم و ندولاریته مخاط آنتروم. بدون زخم یا توده",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/08_gi-gastric-ulcer.json b/data/source/gi_cases/SONIC_GI_Cases/cases/08_gi-gastric-ulcer.json
+index 24e7050..5b138d4 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/08_gi-gastric-ulcer.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/08_gi-gastric-ulcer.json
+@@ -329,8 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 11.4 g/dL، MCV 82 fL، WBC 7,900/µL، Plt 310,000/µL",
+-      "Albumin & Total Protein": "Albumin 3.6 g/dL",
++      "CBC": "Hb 11.4 g/dL (نرمال: 13.5–17.5)، WBC 7,900/µL (نرمال: 4,000–11,000)، Plt 310,000/µL (نرمال: 150,000–400,000)، MCV 82 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 7 mg/L (نرمال: کمتر از 5)، ESR 32 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 24 mg/dL (نرمال: 7–20)، Cr 1.1 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 96 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 13.2 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.6 g/dL (نرمال: 3.5–5.0)، Total protein 6.5 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 22 ng/mL (نرمال: 24–336)، آهن سرم 44 µg/dL (نرمال: 60–170)، TIBC 392 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 11٪ (نرمال: 20–50) (الگوی کمبود آهن)",
+       "H. pylori Urea Breath Test (UBT)": "مثبت (DOB 22‰)",
+       "Upper GI Endoscopy (EGD)": "زخم 2 cm در انحنای کوچک آنتروم با قاعده تمیز و لبه‌های منظم، چین‌های شعاعی. بدون توده",
+       "Gastric Biopsy": "التهاب مزمن فعال با H. pylori. بدون بدخیمی (از لبه و قاعده زخم چهار نمونه)"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/09_gi-duodenal-ulcer.json b/data/source/gi_cases/SONIC_GI_Cases/cases/09_gi-duodenal-ulcer.json
+index ac51cb0..955e617 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/09_gi-duodenal-ulcer.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/09_gi-duodenal-ulcer.json
+@@ -329,7 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 14.6 g/dL، WBC 7,100/µL، Plt 290,000/µL",
++      "CBC": "Hb 14.6 g/dL (نرمال: 13.5–17.5)، WBC 7,100/µL (نرمال: 4,000–11,000)، Plt 290,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 4 mg/L (نرمال: کمتر از 5)، ESR 10 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 142 mmol/L (نرمال: 135–145)، K 4.5 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 27 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 93 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 11.8 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.3 g/dL (نرمال: 3.5–5.0)، Total protein 7.0 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 64 ng/mL (نرمال: 24–336)، آهن سرم 96 µg/dL (نرمال: 60–170)، TIBC 352 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 27٪ (نرمال: 20–50)",
+       "H. pylori Urea Breath Test (UBT)": "مثبت (DOB 16‰)",
+       "Upper GI Endoscopy (EGD)": "زخم 8 mm روی دیواره قدامی بولب دئودنوم با قاعده تمیز. بدون خونریزی فعال",
+       "Gastric Biopsy": "گاستریت آنتروم فعال همراه H. pylori"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/10_gi-celiac-disease.json b/data/source/gi_cases/SONIC_GI_Cases/cases/10_gi-celiac-disease.json
+index 8667f05..b23bf5f 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/10_gi-celiac-disease.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/10_gi-celiac-disease.json
+@@ -329,8 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 12.4 g/dL، MCV 79 fL، WBC 6,400/µL، Plt 330,000/µL",
+-      "Iron Studies": "Ferritin 12 ng/mL (پایین)",
++      "CBC": "Hb 12.4 g/dL (نرمال: 13.5–17.5)، WBC 6,400/µL (نرمال: 4,000–11,000)، Plt 330,000/µL (نرمال: 150,000–400,000)، MCV 79 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 3.4 mg/L (نرمال: کمتر از 5)، ESR 17 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 3.9 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 84 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.7 g/dL (نرمال: 3.5–5.0)، Total protein 6.3 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 12 ng/mL (نرمال: 24–336)، آهن سرم 41 µg/dL (نرمال: 60–170)، TIBC 462 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 9٪ (نرمال: 20–50) (پایین؛ الگوی کمبود آهن)",
+       "Celiac Serology": "tTG-IgA 148 U/mL (طبیعی کمتر از 20)، EMA-IgA مثبت، IgA کل طبیعی",
+       "Upper GI Endoscopy (EGD)": "کاهش و scalloping چین‌های دئودنوم",
+       "Duodenal Biopsy": "آتروفی ویلی، هیپرپلازی کریپت و افزایش IEL بیش از 25 در 100 انتروسیت (Marsh 3b)"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/11_gi-gastric-cancer.json b/data/source/gi_cases/SONIC_GI_Cases/cases/11_gi-gastric-cancer.json
+index 3731dd5..f270f45 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/11_gi-gastric-cancer.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/11_gi-gastric-cancer.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 10.2 g/dL، MCV 76 fL، WBC 8,100/µL، Plt 380,000/µL",
+-      "Iron Studies": "Ferritin 9 ng/mL (کمبود آهن)",
+-      "Albumin & Total Protein": "Albumin 3.1 g/dL",
++      "CBC": "Hb 10.2 g/dL (نرمال: 13.5–17.5)، WBC 8,100/µL (نرمال: 4,000–11,000)، Plt 380,000/µL (نرمال: 150,000–400,000)، MCV 76 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 18 mg/L (نرمال: کمتر از 5)، ESR 52 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 19 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 91 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.1 g/dL (نرمال: 3.5–5.0)، Total protein 5.9 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 9 ng/mL (نرمال: 24–336)، آهن سرم 32 µg/dL (نرمال: 60–170)، TIBC 478 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 7٪ (نرمال: 20–50) (کمبود آهن)",
+       "Upper GI Endoscopy (EGD)": "توده زخمی-قارچی 5 cm در انحنای کوچک بدنه معده با حاشیه برجسته، نامنظم و شکننده",
+       "Gastric Biopsy": "آدنوکارسینوم تیپ روده‌ای. H. pylori مثبت در زمینه",
+       "CT Abdomen": "ضخیم‌شدگی دیواره معده با لنف‌نودهای پری‌گاستریک (حدود 1.2 cm). بدون ضایعه کبدی"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/12_gi-sibo.json b/data/source/gi_cases/SONIC_GI_Cases/cases/12_gi-sibo.json
+index 57d8d57..7ef36ad 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/12_gi-sibo.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/12_gi-sibo.json
+@@ -329,10 +329,16 @@
+   },
+   "investigations": {
+     "key_results": {
++      "CBC": "Hb 13.0 g/dL (نرمال: 12.0–15.5)، WBC 6,100/µL (نرمال: 4,000–11,000)، Plt 254,000/µL (نرمال: 150,000–400,000)، MCV 94 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 2 mg/L (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–30)",
++      "Renal Function & Electrolytes": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 23 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 92 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.6 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.2 g/dL (نرمال: 3.5–5.0)، Total protein 7.0 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 58 ng/mL (نرمال: 11–307)، آهن سرم 78 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 23٪ (نرمال: 20–50)",
+       "Hydrogen Breath Test": "هیدروژن ناشتا 6 ppm، افزایش به 34 ppm در دقیقه 60 (افزایش بیش از 20 ppm در 90 دقیقه، مثبت)",
+       "Celiac Serology": "tTG-IgA 2 U/mL (منفی)",
+-      "Fecal Calprotectin": "28 µg/g (طبیعی)",
+-      "Albumin & Total Protein": "Albumin 4.2 g/dL"
++      "Fecal Calprotectin": "28 µg/g (طبیعی)"
+     },
+     "all_other_items": "یافته خاصی ندارد"
+   }
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/13_gi-crohn-disease.json b/data/source/gi_cases/SONIC_GI_Cases/cases/13_gi-crohn-disease.json
+index c5709fb..e5e9c37 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/13_gi-crohn-disease.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/13_gi-crohn-disease.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 11.8 g/dL، WBC 11,200/µL، Plt 460,000/µL",
+-      "CRP / ESR": "CRP 38 mg/L، ESR 42 mm/h",
+-      "Albumin & Total Protein": "Albumin 3.4 g/dL",
++      "CBC": "Hb 11.8 g/dL (نرمال: 13.5–17.5)، WBC 11,200/µL (نرمال: 4,000–11,000)، Plt 460,000/µL (نرمال: 150,000–400,000)، MCV 79 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 38 mg/L (نرمال: کمتر از 5)، ESR 42 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.7–1.3)، Na 137 mmol/L (نرمال: 135–145)، K 3.7 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 94 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 13.3 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.4 g/dL (نرمال: 3.5–5.0)، Total protein 6.9 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 38 ng/mL (نرمال: 24–336)، آهن سرم 34 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 11٪ (نرمال: 20–50) (الگوی مختلط کمبود آهن و التهاب مزمن)",
+       "Stool Culture": "منفی",
+       "C. difficile Testing": "منفی",
+       "Fecal Calprotectin": "780 µg/g",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/14_gi-ulcerative-colitis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/14_gi-ulcerative-colitis.json
+index 42355cc..94d997a 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/14_gi-ulcerative-colitis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/14_gi-ulcerative-colitis.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 12.4 g/dL، WBC 10,800/µL، Plt 410,000/µL",
+-      "CRP / ESR": "CRP 22 mg/L، ESR 34 mm/h",
+-      "Albumin & Total Protein": "Albumin 3.8 g/dL",
++      "CBC": "Hb 12.4 g/dL (نرمال: 13.5–17.5)، WBC 10,800/µL (نرمال: 4,000–11,000)، Plt 410,000/µL (نرمال: 150,000–400,000)، MCV 82 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 22 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 3.8 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 91 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 12.8 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.8 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 26 ng/mL (نرمال: 24–336)، آهن سرم 46 µg/dL (نرمال: 60–170)، TIBC 385 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 12٪ (نرمال: 20–50) (الگوی کمبود آهن)",
+       "Stool Culture": "منفی",
+       "C. difficile Testing": "منفی",
+       "Ova & Parasite Examination": "منفی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/15_gi-ibs.json b/data/source/gi_cases/SONIC_GI_Cases/cases/15_gi-ibs.json
+index ed01887..ef1af52 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/15_gi-ibs.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/15_gi-ibs.json
+@@ -329,8 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 13.4 g/dL، WBC 6,900/µL، Plt 285,000/µL (طبیعی)",
+-      "CRP / ESR": "CRP کمتر از 3 mg/L، ESR 8 mm/h (طبیعی)",
++      "CBC": "Hb 13.4 g/dL (نرمال: 12.0–15.5)، WBC 6,900/µL (نرمال: 4,000–11,000)، Plt 285,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP کمتر از 3 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 86 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 11.7 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.3 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 41 ng/mL (نرمال: 11–307)، آهن سرم 84 µg/dL (نرمال: 60–170)، TIBC 355 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 24٪ (نرمال: 20–50)",
+       "Celiac Serology": "tTG-IgA 2 U/mL (منفی)",
+       "Fecal Calprotectin": "24 µg/g (طبیعی)"
+     },
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/16_gi-acute-appendicitis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/16_gi-acute-appendicitis.json
+index 0d78a6a..9485923 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/16_gi-acute-appendicitis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/16_gi-acute-appendicitis.json
+@@ -330,8 +330,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 14,800/µL (نوتروفیل 82٪)، Hb 14.9 g/dL، Plt 268,000/µL",
+-      "CRP / ESR": "CRP 48 mg/L",
++      "CBC": "Hb 14.9 g/dL (نرمال: 13.5–17.5)، WBC 14,800/µL (نرمال: 4,000–11,000)، Plt 268,000/µL (نرمال: 150,000–400,000)، MCV 88 fL (نرمال: 80–100)، نوتروفیل 82٪ (نرمال: 40–70٪)",
++      "CRP / ESR": "CRP 48 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 16 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 108 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.5 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 104 ng/mL (نرمال: 24–336)، آهن سرم 71 µg/dL (نرمال: 60–170)، TIBC 335 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 21٪ (نرمال: 20–50)",
+       "Abdominal Ultrasound": "ساختار لوله‌ای کورمانند غیرقابل فشردن در RLQ، قطر 9 mm، مایع اطراف آپاندیس و افزایش خون‌رسانی. بدون آبسه"
+     },
+     "all_other_items": "یافته خاصی ندارد"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/17_gi-hepatitis-a.json b/data/source/gi_cases/SONIC_GI_Cases/cases/17_gi-hepatitis-a.json
+index dee7692..7d2f885 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/17_gi-hepatitis-a.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/17_gi-hepatitis-a.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 4,600/µL، Hb 14.2 g/dL، Plt 210,000/µL",
+-      "PT/INR": "INR 1.2",
+-      "Albumin & Total Protein": "Albumin 4.0 g/dL",
++      "CBC": "Hb 14.2 g/dL (نرمال: 13.5–17.5)، WBC 4,600/µL (نرمال: 4,000–11,000)، Plt 210,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 6 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 11 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 138 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 79 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 14.5 s (نرمال: 11.0–13.5)، INR 1.2 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.0 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 412 ng/mL (نرمال: 24–336)، آهن سرم 142 µg/dL (نرمال: 60–170)، TIBC 292 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 49٪ (نرمال: 20–50) (افزایش فریتین هم‌خوان با آسیب هپاتوسلولار)",
+       "Liver Function Tests (LFTs)": "AST 1,450 U/L، ALT 1,820 U/L، ALP 190 U/L، Total bilirubin 7.8 mg/dL، Direct 5.2 mg/dL",
+       "Viral Hepatitis Panel": "Anti-HAV IgM مثبت. HBsAg، Anti-HBc IgM و Anti-HCV منفی",
+       "Liver Ultrasound": "هپاتومگالی خفیف، ضخیم‌شدگی دیواره کیسه صفرا. مجاری صفراوی طبیعی"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/18_gi-acute-hepatitis-b.json b/data/source/gi_cases/SONIC_GI_Cases/cases/18_gi-acute-hepatitis-b.json
+index bfdfa5d..a36b019 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/18_gi-acute-hepatitis-b.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/18_gi-acute-hepatitis-b.json
+@@ -329,8 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "PT/INR": "INR 1.1",
+-      "Albumin & Total Protein": "Albumin 3.9 g/dL",
++      "CBC": "Hb 12.8 g/dL (نرمال: 12.0–15.5)، WBC 5,200/µL (نرمال: 4,000–11,000)، Plt 232,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 4 mg/L (نرمال: کمتر از 5)، ESR 18 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 10 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 138 mmol/L (نرمال: 135–145)، K 4.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 81 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.9 g/dL (نرمال: 3.5–5.0)، Total protein 7.2 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 236 ng/mL (نرمال: 11–307)، آهن سرم 124 µg/dL (نرمال: 60–170)، TIBC 301 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 41٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "AST 1,120 U/L، ALT 1,540 U/L، ALP 160 U/L، Total bilirubin 2.1 mg/dL، Direct 1.3 mg/dL",
+       "Viral Hepatitis Panel": "HBsAg مثبت، Anti-HBc IgM مثبت، HBeAg مثبت، HBV DNA 2×10⁷ IU/mL، Anti-HBs منفی. Anti-HAV IgM و Anti-HCV منفی",
+       "Liver Ultrasound": "کبد با اندازه و اکوی طبیعی تا هپاتومگالی خفیف. مجاری صفراوی طبیعی"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/19_gi-chronic-hepatitis-c.json b/data/source/gi_cases/SONIC_GI_Cases/cases/19_gi-chronic-hepatitis-c.json
+index 757a842..e0606ab 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/19_gi-chronic-hepatitis-c.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/19_gi-chronic-hepatitis-c.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Plt 168,000/µL، Hb 13.6 g/dL (طبیعی)",
+-      "PT/INR": "INR 1.0",
+-      "Albumin & Total Protein": "Albumin 4.1 g/dL",
++      "CBC": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 5,800/µL (نرمال: 4,000–11,000)، Plt 168,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 22 mm/h (نرمال: 0–30)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 102 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.1 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.1 g/dL (نرمال: 3.5–5.0)، Total protein 7.6 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 142 ng/mL (نرمال: 11–307)، آهن سرم 112 µg/dL (نرمال: 60–170)، TIBC 318 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 35٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "ALT 92 U/L، AST 78 U/L، ALP 105 U/L، Total bilirubin 0.8 mg/dL",
+       "Viral Hepatitis Panel": "Anti-HCV مثبت، HCV RNA 1.4×10⁶ IU/mL، ژنوتیپ 1b. HBsAg منفی",
+       "Liver Ultrasound": "اکوی کمی درشت کبد، بدون ضایعه کانونی، طحال طبیعی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/20_gi-alcohol-associated-liver-disease.json b/data/source/gi_cases/SONIC_GI_Cases/cases/20_gi-alcohol-associated-liver-disease.json
+index 9560272..22c5775 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/20_gi-alcohol-associated-liver-disease.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/20_gi-alcohol-associated-liver-disease.json
+@@ -329,10 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 11.0 g/dL، MCV 104 fL (ماکروسیتوز)، WBC 7,800/µL، Plt 92,000/µL",
+-      "PT/INR": "INR 1.6",
+-      "Renal Function & Electrolytes": "Cr 1.0 mg/dL، BUN 16 mg/dL، Na 131 mmol/L، K 3.8 mmol/L",
+-      "Albumin & Total Protein": "Albumin 2.7 g/dL",
++      "CBC": "Hb 11.0 g/dL (نرمال: 13.5–17.5)، WBC 7,800/µL (نرمال: 4,000–11,000)، Plt 92,000/µL (نرمال: 150,000–400,000)، MCV 104 fL (نرمال: 80–100) (ماکروسیتوز، ترومبوسیتوپنی)",
++      "CRP / ESR": "CRP 11 mg/L (نرمال: کمتر از 5)، ESR 25 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 16 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 131 mmol/L (نرمال: 135–145)، K 3.8 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 88 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 19.5 s (نرمال: 11.0–13.5)، INR 1.6 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 2.7 g/dL (نرمال: 3.5–5.0)، Total protein 6.9 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 548 ng/mL (نرمال: 24–336)، آهن سرم 128 µg/dL (نرمال: 60–170)، TIBC 246 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 52٪ (نرمال: 20–50) (افزایش فریتین و اشباع ترانسفرین هم‌خوان با بیماری کبدی الکلی)",
+       "Liver Function Tests (LFTs)": "AST 118 U/L، ALT 54 U/L (نسبت AST/ALT بیش از 2)، ALP 140 U/L، Total bilirubin 3.4 mg/dL",
+       "Viral Hepatitis Panel": "منفی",
+       "Liver Ultrasound": "کبد با اکوی درشت و کانتور ندولار، اسپلنومگالی 13.5 cm، آسیت متوسط. ورید پورت باز"
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/21_gi-mash.json b/data/source/gi_cases/SONIC_GI_Cases/cases/21_gi-mash.json
+index 8fb4bc7..a1e5713 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/21_gi-mash.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/21_gi-mash.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 14.8 g/dL، Plt 224,000/µL (طبیعی)",
+-      "Blood Glucose": "ناشتا 118 mg/dL",
+-      "Iron Studies": "Ferritin 420 ng/mL (بالا)، اشباع ترانسفرین 28٪ (طبیعی)",
++      "CBC": "Hb 14.8 g/dL (نرمال: 13.5–17.5)، WBC 7,200/µL (نرمال: 4,000–11,000)، Plt 224,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 5.8 mg/L (نرمال: کمتر از 5)، ESR 12 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 1.0 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 118 mg/dL (نرمال: 70–99) (بالاتر از طبیعی)",
++      "PT/INR": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 420 ng/mL (نرمال: 24–336)، آهن سرم 92 µg/dL (نرمال: 60–170)، TIBC 330 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 28٪ (نرمال: 20–50) (فریتین بالا با اشباع ترانسفرین طبیعی)",
+       "Liver Function Tests (LFTs)": "ALT 78 U/L، AST 52 U/L، ALP 96 U/L، Total bilirubin 0.7 mg/dL",
+       "Viral Hepatitis Panel": "منفی",
+       "Autoimmune Liver Panel": "منفی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/22_gi-acute-liver-failure.json b/data/source/gi_cases/SONIC_GI_Cases/cases/22_gi-acute-liver-failure.json
+index 46987d3..7bfd9be 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/22_gi-acute-liver-failure.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/22_gi-acute-liver-failure.json
+@@ -329,11 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 13,200/µL، Hb 13.0 g/dL، Plt 120,000/µL",
+-      "PT/INR": "INR 4.2",
+-      "Renal Function & Electrolytes": "Cr 1.9 mg/dL، BUN 34 mg/dL، Na 132 mmol/L، K 3.4 mmol/L",
+-      "Blood Glucose": "52 mg/dL (هیپوگلیسمی)",
+-      "Albumin & Total Protein": "Albumin 3.0 g/dL",
++      "CBC": "Hb 13.0 g/dL (نرمال: 13.5–17.5)، WBC 13,200/µL (نرمال: 4,000–11,000)، Plt 120,000/µL (نرمال: 150,000–400,000)، MCV 91 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 34 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 34 mg/dL (نرمال: 7–20)، Cr 1.9 mg/dL (نرمال: 0.7–1.3)، Na 132 mmol/L (نرمال: 135–145)، K 3.4 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 18 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 52 mg/dL (نرمال: کمتر از 140) (هیپوگلیسمی)",
++      "PT/INR": "PT 51.2 s (نرمال: 11.0–13.5)، INR 4.2 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.0 g/dL (نرمال: 3.5–5.0)، Total protein 5.9 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 1,860 ng/mL (نرمال: 24–336)، آهن سرم 176 µg/dL (نرمال: 60–170)، TIBC 238 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 74٪ (نرمال: 20–50) (افزایش شدید فریتین هم‌خوان با نکروز هپاتوسلولار)",
+       "Liver Function Tests (LFTs)": "AST 5,200 U/L، ALT 4,800 U/L، ALP 120 U/L، Total bilirubin 6.5 mg/dL",
+       "Viral Hepatitis Panel": "Anti-HAV IgM، HBsAg، Anti-HBc IgM و Anti-HCV همگی منفی",
+       "Autoimmune Liver Panel": "منفی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/23_gi-primary-biliary-cholangitis-pbc.json b/data/source/gi_cases/SONIC_GI_Cases/cases/23_gi-primary-biliary-cholangitis-pbc.json
+index a5745fe..8a85bf7 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/23_gi-primary-biliary-cholangitis-pbc.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/23_gi-primary-biliary-cholangitis-pbc.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "طبیعی (Hb 13.2 g/dL، Plt 265,000/µL)",
+-      "PT/INR": "INR 1.0",
+-      "Albumin & Total Protein": "Albumin 4.2 g/dL",
++      "CBC": "Hb 13.2 g/dL (نرمال: 12.0–15.5)، WBC 6,400/µL (نرمال: 4,000–11,000)، Plt 265,000/µL (نرمال: 150,000–400,000)، MCV 92 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 38 mm/h (نرمال: 0–30)",
++      "Renal Function & Electrolytes": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.8 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 26 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 94 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 11.9 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.2 g/dL (نرمال: 3.5–5.0)، Total protein 7.9 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 96 ng/mL (نرمال: 11–307)، آهن سرم 90 µg/dL (نرمال: 60–170)، TIBC 345 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 26٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "ALP 520 U/L، ALT 64 U/L، AST 58 U/L، Total bilirubin 1.0 mg/dL",
+       "Viral Hepatitis Panel": "منفی",
+       "Autoimmune Liver Panel": "AMA مثبت (تیتر 1:320)، ANA مثبت ضعیف (1:80)، ASMA منفی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/24_gi-primary-sclerosing-cholangitis-psc.json b/data/source/gi_cases/SONIC_GI_Cases/cases/24_gi-primary-sclerosing-cholangitis-psc.json
+index fc231fb..d986614 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/24_gi-primary-sclerosing-cholangitis-psc.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/24_gi-primary-sclerosing-cholangitis-psc.json
+@@ -329,9 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "طبیعی (Hb 13.8 g/dL، Plt 240,000/µL)",
+-      "PT/INR": "INR 1.0",
+-      "Albumin & Total Protein": "Albumin 4.1 g/dL",
++      "CBC": "Hb 13.8 g/dL (نرمال: 13.5–17.5)، WBC 6,900/µL (نرمال: 4,000–11,000)، Plt 240,000/µL (نرمال: 150,000–400,000)، MCV 86 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 7 mg/L (نرمال: کمتر از 5)، ESR 17 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 13 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 140 mmol/L (نرمال: 135–145)، K 4.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 88 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.1 g/dL (نرمال: 3.5–5.0)، Total protein 7.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 44 ng/mL (نرمال: 24–336)، آهن سرم 74 µg/dL (نرمال: 60–170)، TIBC 368 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 20٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "ALP 480 U/L، ALT 88 U/L، AST 72 U/L، Total bilirubin 1.2 mg/dL",
+       "Viral Hepatitis Panel": "منفی",
+       "Autoimmune Liver Panel": "p-ANCA مثبت (1:160)، ANA، AMA و ASMA منفی",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/25_gi-choledocholithiasis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/25_gi-choledocholithiasis.json
+index e5d04cc..651ccec 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/25_gi-choledocholithiasis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/25_gi-choledocholithiasis.json
+@@ -330,9 +330,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 9,800/µL، Hb 13.6 g/dL",
+-      "CRP / ESR": "CRP 8 mg/L",
+-      "PT/INR": "INR 1.1",
++      "CBC": "Hb 13.6 g/dL (نرمال: 12.0–15.5)، WBC 9,800/µL (نرمال: 4,000–11,000)، Plt 296,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 8 mg/L (نرمال: کمتر از 5)، ESR 26 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 14 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 139 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 106 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 13.4 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.0 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 88 ng/mL (نرمال: 11–307)، آهن سرم 74 µg/dL (نرمال: 60–170)، TIBC 340 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 22٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "ALP 380 U/L، AST 140 U/L، ALT 180 U/L، Total bilirubin 4.6 mg/dL، Direct 3.4 mg/dL",
+       "Serum Lipase": "120 U/L (کمی بالا، کمتر از 3 برابر حد بالا)",
+       "Abdominal Ultrasound": "سنگ‌های متعدد کیسه صفرا. CBD متسع (9 mm) و بدون دیدن سنگ. مجاری داخل کبدی خفیف متسع",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/26_gi-acute-alcoholic-pancreatitis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/26_gi-acute-alcoholic-pancreatitis.json
+index c8074d5..66b45d3 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/26_gi-acute-alcoholic-pancreatitis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/26_gi-acute-alcoholic-pancreatitis.json
+@@ -330,11 +330,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 15,800/µL، Hb 15.8 g/dL (تغلیظ خون)، Plt 310,000/µL",
+-      "CRP / ESR": "CRP 112 mg/L",
+-      "Renal Function & Electrolytes": "BUN 28 mg/dL، Cr 1.3 mg/dL، Na 134 mmol/L، K 3.6 mmol/L",
+-      "Blood Glucose": "186 mg/dL",
+-      "Albumin & Total Protein": "Albumin 3.4 g/dL",
++      "CBC": "Hb 15.8 g/dL (نرمال: 13.5–17.5)، WBC 15,800/µL (نرمال: 4,000–11,000)، Plt 310,000/µL (نرمال: 150,000–400,000)، MCV 95 fL (نرمال: 80–100) (تغلیظ خون)",
++      "CRP / ESR": "CRP 112 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–15)",
++      "Renal Function & Electrolytes": "BUN 28 mg/dL (نرمال: 7–20)، Cr 1.3 mg/dL (نرمال: 0.7–1.3)، Na 134 mmol/L (نرمال: 135–145)، K 3.6 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 21 mmol/L (نرمال: 22–29)، کلسیم 7.9 mg/dL (نرمال: 8.5–10.5)",
++      "Blood Glucose": "گلوکز تصادفی 186 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 13.6 s (نرمال: 11.0–13.5)، INR 1.1 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.4 g/dL (نرمال: 3.5–5.0)، Total protein 6.2 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 312 ng/mL (نرمال: 24–336)، آهن سرم 54 µg/dL (نرمال: 60–170)، TIBC 265 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 20٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "AST 96 U/L، ALT 52 U/L، ALP 118 U/L، Total bilirubin 1.4 mg/dL",
+       "Serum Lipase": "1,650 U/L (حدود 27 برابر حد بالا)",
+       "Serum Amylase": "780 U/L",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/27_gi-acute-cholangitis.json b/data/source/gi_cases/SONIC_GI_Cases/cases/27_gi-acute-cholangitis.json
+index 66056b6..fe25c8f 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/27_gi-acute-cholangitis.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/27_gi-acute-cholangitis.json
+@@ -329,10 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 19,500/µL (نوتروفیل 88٪)، Hb 13.0 g/dL، Plt 180,000/µL",
+-      "CRP / ESR": "CRP 165 mg/L",
+-      "PT/INR": "INR 1.3",
+-      "Renal Function & Electrolytes": "Cr 1.4 mg/dL، BUN 30 mg/dL، Na 134 mmol/L، K 3.9 mmol/L",
++      "CBC": "Hb 13.0 g/dL (نرمال: 12.0–15.5)، WBC 19,500/µL (نرمال: 4,000–11,000)، Plt 180,000/µL (نرمال: 150,000–400,000)، MCV 90 fL (نرمال: 80–100)، نوتروفیل 88٪ (نرمال: 40–70٪)",
++      "CRP / ESR": "CRP 165 mg/L (نرمال: کمتر از 5)، ESR 58 mm/h (نرمال: 0–30)",
++      "Renal Function & Electrolytes": "BUN 30 mg/dL (نرمال: 7–20)، Cr 1.4 mg/dL (نرمال: 0.6–1.1)، Na 134 mmol/L (نرمال: 135–145)، K 3.9 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 20 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز تصادفی 152 mg/dL (نرمال: کمتر از 140) (هیپرگلیسمی استرسی)",
++      "PT/INR": "PT 15.9 s (نرمال: 11.0–13.5)، INR 1.3 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.2 g/dL (نرمال: 3.5–5.0)، Total protein 6.4 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 486 ng/mL (نرمال: 11–307)، آهن سرم 28 µg/dL (نرمال: 60–170)، TIBC 212 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 13٪ (نرمال: 20–50) (الگوی التهاب حاد)",
+       "Liver Function Tests (LFTs)": "ALP 420 U/L، AST 160 U/L، ALT 190 U/L، Total bilirubin 6.8 mg/dL، Direct 5.0 mg/dL",
+       "Serum Lipase": "70 U/L (طبیعی)",
+       "Abdominal Ultrasound": "CBD متسع (12 mm) با اتساع مجاری داخل کبدی، سنگ در کیسه صفرا",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/28_gi-rectal-cancer.json b/data/source/gi_cases/SONIC_GI_Cases/cases/28_gi-rectal-cancer.json
+index 4d3ef86..9850b17 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/28_gi-rectal-cancer.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/28_gi-rectal-cancer.json
+@@ -329,8 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 9.6 g/dL، MCV 72 fL، WBC 8,400/µL، Plt 420,000/µL",
+-      "Iron Studies": "Ferritin 8 ng/mL، آهن سرم پایین (کمبود آهن)",
++      "CBC": "Hb 9.6 g/dL (نرمال: 13.5–17.5)، WBC 8,400/µL (نرمال: 4,000–11,000)، Plt 420,000/µL (نرمال: 150,000–400,000)، MCV 72 fL (نرمال: 80–100) (کم‌خونی میکروسیتیک؛ ترومبوسیتوز واکنشی)",
++      "CRP / ESR": "CRP 14 mg/L (نرمال: کمتر از 5)، ESR 46 mm/h (نرمال: 0–20)",
++      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 4.3 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
++      "Blood Glucose": "گلوکز ناشتا 102 mg/dL (نرمال: 70–99)",
++      "PT/INR": "PT 12.5 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.7 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 8 ng/mL (نرمال: 24–336)، آهن سرم 24 µg/dL (نرمال: 60–170)، TIBC 486 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 5٪ (نرمال: 20–50) (کمبود آهن)",
+       "Fecal Immunochemical Test (FIT)": "مثبت",
+       "Colonoscopy": "توده زخمی محیطی در رکتوم (حدود 6 cm از لبه مقعد) که لومن را تنگ کرده، اسکوپ عبور می‌کند. کولون پروگزیمال بدون ضایعه",
+       "Colorectal Biopsy": "آدنوکارسینوم با تمایز متوسط",
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/29_gi-acute-gastroenteritis-with-dehydration.json b/data/source/gi_cases/SONIC_GI_Cases/cases/29_gi-acute-gastroenteritis-with-dehydration.json
+index 0785b33..7be1ffb 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/29_gi-acute-gastroenteritis-with-dehydration.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/29_gi-acute-gastroenteritis-with-dehydration.json
+@@ -329,10 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "WBC 12,000/µL، Hb 12.5 g/dL (تغلیظ خون)، Plt 380,000/µL",
+-      "CRP / ESR": "CRP 12 mg/L",
+-      "Renal Function & Electrolytes": "Na 134 mmol/L، K 3.1 mmol/L، بی‌کربنات 14 mmol/L، BUN 38 mg/dL، Cr 0.6 mg/dL (بالا برای سن)",
+-      "Blood Glucose": "58 mg/dL (پایین)",
++      "CBC": "Hb 12.5 g/dL (نرمال: 10.5–13.5)، WBC 12,000/µL (نرمال: 6,000–17,000)، Plt 380,000/µL (نرمال: 150,000–450,000)، MCV 78 fL (نرمال: 72–86) (Hb: تغلیظ خون)",
++      "CRP / ESR": "CRP 12 mg/L (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–10)",
++      "Renal Function & Electrolytes": "BUN 38 mg/dL (نرمال: 5–18)، Cr 0.6 mg/dL (نرمال: 0.2–0.4) (بالا برای سن)، Na 134 mmol/L (نرمال: 135–145)، K 3.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 14 mmol/L (نرمال: 20–28)، Cl 109 mmol/L (نرمال: 98–107)",
++      "Blood Glucose": "گلوکز تصادفی 58 mg/dL (نرمال: 60–100) (پایین)",
++      "PT/INR": "PT 12.0 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 4.6 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.0)",
++      "Iron Studies": "Ferritin 28 ng/mL (نرمال: 10–60)، آهن سرم 62 µg/dL (نرمال: 50–120)، TIBC 330 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 19٪ (نرمال: 20–50)",
+       "Stool Analysis": "آبکی، بدون خون و مخاط، WBC و RBC ناچیز",
+       "Stool Culture": "بدون رشد پاتوژن"
+     },
+diff --git a/data/source/gi_cases/SONIC_GI_Cases/cases/30_gi-mallory-weiss-syndrome.json b/data/source/gi_cases/SONIC_GI_Cases/cases/30_gi-mallory-weiss-syndrome.json
+index f6a34a3..457d0b8 100644
+--- a/data/source/gi_cases/SONIC_GI_Cases/cases/30_gi-mallory-weiss-syndrome.json
++++ b/data/source/gi_cases/SONIC_GI_Cases/cases/30_gi-mallory-weiss-syndrome.json
+@@ -329,10 +329,13 @@
+   },
+   "investigations": {
+     "key_results": {
+-      "CBC": "Hb 11.4 g/dL، WBC 9,200/µL، Plt 245,000/µL",
+-      "PT/INR": "INR 1.0",
+-      "Renal Function & Electrolytes": "BUN 22 mg/dL، Cr 0.5 mg/dL، Na 134 mmol/L، K 3.2 mmol/L، بی‌کربنات 29 mmol/L",
+-      "Blood Glucose": "82 mg/dL",
++      "CBC": "Hb 11.4 g/dL (نرمال: 11.0–14.0)، WBC 9,200/µL (نرمال: 5,700–13,600)، Plt 245,000/µL (نرمال: 150,000–400,000)، MCV 86 fL (نرمال: 80–100)",
++      "CRP / ESR": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 24 mm/h (نرمال: 0–20؛ در بارداری تا ≈40 قابل قبول)",
++      "Renal Function & Electrolytes": "BUN 22 mg/dL (نرمال: 7–20)، Cr 0.5 mg/dL (نرمال: 0.4–0.8)، Na 134 mmol/L (نرمال: 135–145)، K 3.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 29 mmol/L (نرمال: 22–29)، Cl 93 mmol/L (نرمال: 98–107)",
++      "Blood Glucose": "گلوکز تصادفی 82 mg/dL (نرمال: کمتر از 140)",
++      "PT/INR": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
++      "Albumin & Total Protein": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.5 g/dL (نرمال: 6.0–8.3)",
++      "Iron Studies": "Ferritin 34 ng/mL (نرمال: 11–307)، آهن سرم 72 µg/dL (نرمال: 60–170)، TIBC 395 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 18٪ (نرمال: 20–50)",
+       "Liver Function Tests (LFTs)": "AST 24 U/L، ALT 20 U/L، Total bilirubin 0.6 mg/dL (طبیعی)",
+       "Upper GI Endoscopy (EGD)": "پارگی طولی مخاطی 1.5 cm در محل GEJ با لخته چسبیده و بدون خونریزی فعال. بدون واریس یا زخم"
+     },

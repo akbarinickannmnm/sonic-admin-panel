@@ -329,9 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "Hb 12.4 g/dL، WBC 10,800/µL، Plt 410,000/µL",
-      "CRP / ESR": "CRP 22 mg/L، ESR 34 mm/h",
-      "Albumin & Total Protein": "Albumin 3.8 g/dL",
+      "CBC": "Hb 12.4 g/dL (نرمال: 13.5–17.5)، WBC 10,800/µL (نرمال: 4,000–11,000)، Plt 410,000/µL (نرمال: 150,000–400,000)، MCV 82 fL (نرمال: 80–100)",
+      "CRP / ESR": "CRP 22 mg/L (نرمال: کمتر از 5)، ESR 34 mm/h (نرمال: 0–15)",
+      "Renal Function & Electrolytes": "BUN 15 mg/dL (نرمال: 7–20)، Cr 0.9 mg/dL (نرمال: 0.7–1.3)، Na 139 mmol/L (نرمال: 135–145)، K 3.8 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 24 mmol/L (نرمال: 22–29)",
+      "Blood Glucose": "گلوکز تصادفی 91 mg/dL (نرمال: کمتر از 140)",
+      "PT/INR": "PT 12.8 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.8 g/dL (نرمال: 6.0–8.3)",
+      "Iron Studies": "Ferritin 26 ng/mL (نرمال: 24–336)، آهن سرم 46 µg/dL (نرمال: 60–170)، TIBC 385 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 12٪ (نرمال: 20–50) (الگوی کمبود آهن)",
       "Stool Culture": "منفی",
       "C. difficile Testing": "منفی",
       "Ova & Parasite Examination": "منفی",

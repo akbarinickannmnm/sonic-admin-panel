@@ -329,8 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "Hb 13.4 g/dL، WBC 6,900/µL، Plt 285,000/µL (طبیعی)",
-      "CRP / ESR": "CRP کمتر از 3 mg/L، ESR 8 mm/h (طبیعی)",
+      "CBC": "Hb 13.4 g/dL (نرمال: 12.0–15.5)، WBC 6,900/µL (نرمال: 4,000–11,000)، Plt 285,000/µL (نرمال: 150,000–400,000)، MCV 89 fL (نرمال: 80–100)",
+      "CRP / ESR": "CRP کمتر از 3 mg/L (نرمال: کمتر از 5)، ESR 8 mm/h (نرمال: 0–20)",
+      "Renal Function & Electrolytes": "BUN 12 mg/dL (نرمال: 7–20)، Cr 0.7 mg/dL (نرمال: 0.6–1.1)، Na 140 mmol/L (نرمال: 135–145)، K 4.0 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 25 mmol/L (نرمال: 22–29)",
+      "Blood Glucose": "گلوکز ناشتا 86 mg/dL (نرمال: 70–99)",
+      "PT/INR": "PT 11.7 s (نرمال: 11.0–13.5)، INR 0.9 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 4.4 g/dL (نرمال: 3.5–5.0)، Total protein 7.3 g/dL (نرمال: 6.0–8.3)",
+      "Iron Studies": "Ferritin 41 ng/mL (نرمال: 11–307)، آهن سرم 84 µg/dL (نرمال: 60–170)، TIBC 355 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 24٪ (نرمال: 20–50)",
       "Celiac Serology": "tTG-IgA 2 U/mL (منفی)",
       "Fecal Calprotectin": "24 µg/g (طبیعی)"
     },

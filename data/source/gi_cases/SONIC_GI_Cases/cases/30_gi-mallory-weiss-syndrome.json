@@ -329,10 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "Hb 11.4 g/dL، WBC 9,200/µL، Plt 245,000/µL",
-      "PT/INR": "INR 1.0",
-      "Renal Function & Electrolytes": "BUN 22 mg/dL، Cr 0.5 mg/dL، Na 134 mmol/L، K 3.2 mmol/L، بی‌کربنات 29 mmol/L",
-      "Blood Glucose": "82 mg/dL",
+      "CBC": "Hb 11.4 g/dL (نرمال: 11.0–14.0)، WBC 9,200/µL (نرمال: 5,700–13,600)، Plt 245,000/µL (نرمال: 150,000–400,000)، MCV 86 fL (نرمال: 80–100)",
+      "CRP / ESR": "CRP 3 mg/L (نرمال: کمتر از 5)، ESR 24 mm/h (نرمال: 0–20؛ در بارداری تا ≈40 قابل قبول)",
+      "Renal Function & Electrolytes": "BUN 22 mg/dL (نرمال: 7–20)، Cr 0.5 mg/dL (نرمال: 0.4–0.8)، Na 134 mmol/L (نرمال: 135–145)، K 3.2 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 29 mmol/L (نرمال: 22–29)، Cl 93 mmol/L (نرمال: 98–107)",
+      "Blood Glucose": "گلوکز تصادفی 82 mg/dL (نرمال: کمتر از 140)",
+      "PT/INR": "PT 12.4 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 3.8 g/dL (نرمال: 3.5–5.0)، Total protein 6.5 g/dL (نرمال: 6.0–8.3)",
+      "Iron Studies": "Ferritin 34 ng/mL (نرمال: 11–307)، آهن سرم 72 µg/dL (نرمال: 60–170)، TIBC 395 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 18٪ (نرمال: 20–50)",
       "Liver Function Tests (LFTs)": "AST 24 U/L، ALT 20 U/L، Total bilirubin 0.6 mg/dL (طبیعی)",
       "Upper GI Endoscopy (EGD)": "پارگی طولی مخاطی 1.5 cm در محل GEJ با لخته چسبیده و بدون خونریزی فعال. بدون واریس یا زخم"
     },

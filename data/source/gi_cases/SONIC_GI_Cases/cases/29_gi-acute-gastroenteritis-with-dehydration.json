@@ -329,10 +329,13 @@
   },
   "investigations": {
     "key_results": {
-      "CBC": "WBC 12,000/µL، Hb 12.5 g/dL (تغلیظ خون)، Plt 380,000/µL",
-      "CRP / ESR": "CRP 12 mg/L",
-      "Renal Function & Electrolytes": "Na 134 mmol/L، K 3.1 mmol/L، بی‌کربنات 14 mmol/L، BUN 38 mg/dL، Cr 0.6 mg/dL (بالا برای سن)",
-      "Blood Glucose": "58 mg/dL (پایین)",
+      "CBC": "Hb 12.5 g/dL (نرمال: 10.5–13.5)، WBC 12,000/µL (نرمال: 6,000–17,000)، Plt 380,000/µL (نرمال: 150,000–450,000)، MCV 78 fL (نرمال: 72–86) (Hb: تغلیظ خون)",
+      "CRP / ESR": "CRP 12 mg/L (نرمال: کمتر از 5)، ESR 14 mm/h (نرمال: 0–10)",
+      "Renal Function & Electrolytes": "BUN 38 mg/dL (نرمال: 5–18)، Cr 0.6 mg/dL (نرمال: 0.2–0.4) (بالا برای سن)، Na 134 mmol/L (نرمال: 135–145)، K 3.1 mmol/L (نرمال: 3.5–5.0)، بی‌کربنات 14 mmol/L (نرمال: 20–28)، Cl 109 mmol/L (نرمال: 98–107)",
+      "Blood Glucose": "گلوکز تصادفی 58 mg/dL (نرمال: 60–100) (پایین)",
+      "PT/INR": "PT 12.0 s (نرمال: 11.0–13.5)، INR 1.0 (نرمال: 0.8–1.2)",
+      "Albumin & Total Protein": "Albumin 4.6 g/dL (نرمال: 3.5–5.0)، Total protein 7.1 g/dL (نرمال: 6.0–8.0)",
+      "Iron Studies": "Ferritin 28 ng/mL (نرمال: 10–60)، آهن سرم 62 µg/dL (نرمال: 50–120)، TIBC 330 µg/dL (نرمال: 250–450)، اشباع ترانسفرین 19٪ (نرمال: 20–50)",
       "Stool Analysis": "آبکی، بدون خون و مخاط، WBC و RBC ناچیز",
       "Stool Culture": "بدون رشد پاتوژن"
     },
