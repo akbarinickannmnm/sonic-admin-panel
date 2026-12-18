@@ -1,0 +1,23 @@
+{
+  "sourceDir": "data/source",
+  "courses": {
+    "GI": {
+      "format": "json",
+      "casesDir": "gi_cases/SONIC_GI_Cases",
+      "legacyDocx": "gi_scenario_and_cc.docx"
+    },
+    "Rheumatology": {
+      "scenarioFormat": "rheum",
+      "defaultHistoryAnswer": "نه، مورد خاصی ندارم (پاسخ پیش‌فرض طبق قواعد فایل پاسخ‌ها)",
+      "files": {
+        "scenario": "rheumatology_disease_and_scenarios",
+        "historyBank": "rheumatology_history_questions",
+        "peBank": "rheumatology_physical_examination_bank",
+        "invBank": "ruematology_investigation_bank",
+        "historyAnswers": "rheumatology_history_answers.md",
+        "peAnswers": "rheumatology_physical_examinations_answers",
+        "invAnswers": "rheumatology_investigations_answers"
+      }
+    }
+  }
+}

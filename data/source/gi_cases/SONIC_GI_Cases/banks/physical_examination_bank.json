@@ -1,0 +1,100 @@
+[
+  {
+    "category": "1. Vital Signs & Initial Observations",
+    "items": [
+      "Vital Signs",
+      "General Appearance",
+      "Level of Consciousness & Orientation",
+      "Jaundice",
+      "Pallor",
+      "Cyanosis",
+      "Cachexia",
+      "Severe dehydration",
+      "Respiratory distress",
+      "Visible diaphoresis"
+    ]
+  },
+  {
+    "category": "2. Head, Neck & Oral",
+    "items": [
+      "Eye Examination",
+      "Oral Cavity Examination",
+      "Breath Examination",
+      "Lymph Node Examination",
+      "JVP Assessment"
+    ]
+  },
+  {
+    "category": "3. Hands, Skin & Extremities",
+    "items": [
+      "Hand & Nail Examination",
+      "Skin Examination",
+      "Peripheral Edema",
+      "Peripheral Muscle Wasting"
+    ]
+  },
+  {
+    "category": "4. Abdominal Inspection",
+    "items": [
+      "Abdominal distension",
+      "Surgical scars",
+      "Visible peristalsis",
+      "Visible pulsation",
+      "Dilated abdominal veins",
+      "Umbilical abnormalities",
+      "Flank bulging",
+      "Cullen sign",
+      "Grey Turner sign",
+      "Abdominal wall hernias"
+    ]
+  },
+  {
+    "category": "5. Abdominal Auscultation",
+    "items": [
+      "Bowel Sounds",
+      "Abdominal Bruits",
+      "Hepatic Friction Rub"
+    ]
+  },
+  {
+    "category": "6. Abdominal Percussion & Palpation",
+    "subcategories": [
+      {
+        "name": "Percussion",
+        "items": [
+          "General Abdominal Percussion",
+          "Liver Span",
+          "Shifting Dullness"
+        ]
+      },
+      {
+        "name": "Palpation",
+        "items": [
+          "Light Abdominal Palpation",
+          "Deep Abdominal Palpation",
+          "Liver Palpation",
+          "Spleen Palpation",
+          "Hernial Orifices Examination"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "7. Anorectal Examination",
+    "items": [
+      "Perianal Inspection",
+      "Digital Rectal Examination (DRE)"
+    ]
+  },
+  {
+    "category": "Outside the Seven Main Categories",
+    "items": [
+      "Murphy",
+      "Rovsing",
+      "Psoas",
+      "Obturator",
+      "Rebound Tenderness",
+      "CVA Tenderness"
+    ]
+  }
+]

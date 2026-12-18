@@ -1,0 +1,11 @@
+{
+  "_help": "Completeness rules. Edit and reload the page; no rebuild needed. Statuses: Missing (no content) / Incomplete (below minimum) / Needs Review (meets minimum but has inconsistencies) / Complete.",
+  "scenario": { "minNarrativeChars": 120, "requireChiefComplaint": true },
+  "history": { "minAnswered": 10, "requireKeyQuestionsAnswered": true },
+  "physicalExam": { "minFindings": 3, "requireVitalSigns": true },
+  "investigations": { "minResults": 1, "requireExpectedTests": true },
+  "diagnosis": { "requirePrimary": true, "minDifferentials": 3 },
+  "management": { "minItems": 1 },
+  "learning": { "minItems": 1 },
+  "weights": { "Complete": 1, "Needs Review": 0.75, "Incomplete": 0.5, "Missing": 0 }
+}

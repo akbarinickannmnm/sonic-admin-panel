@@ -1,0 +1,216 @@
+{
+  "course": "Gastroenterology",
+  "totalCases": 30,
+  "cases": [
+    {
+      "caseNumber": 1,
+      "caseId": "gi-achalasia",
+      "disease": "Achalasia",
+      "chiefComplaint": "طولانی شدن وعده‌ها و برگشت غذا به دهان",
+      "file": "cases/01_gi-achalasia.json"
+    },
+    {
+      "caseNumber": 2,
+      "caseId": "gi-gerd",
+      "disease": "GERD",
+      "chiefComplaint": "ارجاع توسط دندان‌پزشک",
+      "file": "cases/02_gi-gerd.json"
+    },
+    {
+      "caseNumber": 3,
+      "caseId": "gi-barrett-esophagus",
+      "disease": "Barrett Esophagus",
+      "chiefComplaint": "مشاوره قبل از عمل اسلیو معده",
+      "file": "cases/03_gi-barrett-esophagus.json"
+    },
+    {
+      "caseNumber": 4,
+      "caseId": "gi-eosinophilic-esophagitis",
+      "disease": "Eosinophilic Esophagitis",
+      "chiefComplaint": "گیر کردن غذا در گلو",
+      "file": "cases/04_gi-eosinophilic-esophagitis.json"
+    },
+    {
+      "caseNumber": 5,
+      "caseId": "gi-esophageal-varices",
+      "disease": "Esophageal Varices",
+      "chiefComplaint": "استفراغ خونی",
+      "file": "cases/05_gi-esophageal-varices.json"
+    },
+    {
+      "caseNumber": 6,
+      "caseId": "gi-esophageal-adenocarcinoma",
+      "disease": "Esophageal Adenocarcinoma",
+      "chiefComplaint": "سختی در بلع غذا",
+      "file": "cases/06_gi-esophageal-adenocarcinoma.json"
+    },
+    {
+      "caseNumber": 7,
+      "caseId": "gi-h-pylori-gastritis",
+      "disease": "H. pylori Gastritis",
+      "chiefComplaint": "درد مبهم قسمت بالای شکم بعد از غذا",
+      "file": "cases/07_gi-h-pylori-gastritis.json"
+    },
+    {
+      "caseNumber": 8,
+      "caseId": "gi-gastric-ulcer",
+      "disease": "Gastric Ulcer",
+      "chiefComplaint": "درد و احساس سنگینی بالای شکم بعد از غذا",
+      "file": "cases/08_gi-gastric-ulcer.json"
+    },
+    {
+      "caseNumber": 9,
+      "caseId": "gi-duodenal-ulcer",
+      "disease": "Duodenal Ulcer",
+      "chiefComplaint": "بیدار شدن از خواب با درد معده",
+      "file": "cases/09_gi-duodenal-ulcer.json"
+    },
+    {
+      "caseNumber": 10,
+      "caseId": "gi-celiac-disease",
+      "disease": "Celiac Disease",
+      "chiefComplaint": "نفخ و گاهی اسهال",
+      "file": "cases/10_gi-celiac-disease.json"
+    },
+    {
+      "caseNumber": 11,
+      "caseId": "gi-gastric-cancer",
+      "disease": "Gastric Cancer",
+      "chiefComplaint": "کاهش اشتها",
+      "file": "cases/11_gi-gastric-cancer.json"
+    },
+    {
+      "caseNumber": 12,
+      "caseId": "gi-sibo",
+      "disease": "SIBO",
+      "chiefComplaint": "نفخ شدید بعد از غذا و اسهال",
+      "file": "cases/12_gi-sibo.json"
+    },
+    {
+      "caseNumber": 13,
+      "caseId": "gi-crohn-disease",
+      "disease": "Crohn Disease",
+      "chiefComplaint": "مشاهده خون در مدفوع",
+      "file": "cases/13_gi-crohn-disease.json"
+    },
+    {
+      "caseNumber": 14,
+      "caseId": "gi-ulcerative-colitis",
+      "disease": "Ulcerative Colitis",
+      "chiefComplaint": "مشاهده خون در مدفوع",
+      "file": "cases/14_gi-ulcerative-colitis.json"
+    },
+    {
+      "caseNumber": 15,
+      "caseId": "gi-ibs",
+      "disease": "IBS",
+      "chiefComplaint": "دل‌پیچه و افزایش دفعات دستشویی رفتن",
+      "file": "cases/15_gi-ibs.json"
+    },
+    {
+      "caseNumber": 16,
+      "caseId": "gi-acute-appendicitis",
+      "disease": "Acute Appendicitis",
+      "chiefComplaint": "درد شکم که به‌تدریج شدیدتر شده",
+      "file": "cases/16_gi-acute-appendicitis.json"
+    },
+    {
+      "caseNumber": 17,
+      "caseId": "gi-hepatitis-a",
+      "disease": "Hepatitis A",
+      "chiefComplaint": "زرد شدن پوست و چشم‌ها",
+      "file": "cases/17_gi-hepatitis-a.json"
+    },
+    {
+      "caseNumber": 18,
+      "caseId": "gi-acute-hepatitis-b",
+      "disease": "Acute Hepatitis B",
+      "chiefComplaint": "تیره شدن ادرار، خستگی و تهوع",
+      "file": "cases/18_gi-acute-hepatitis-b.json"
+    },
+    {
+      "caseNumber": 19,
+      "caseId": "gi-chronic-hepatitis-c",
+      "disease": "Chronic Hepatitis C",
+      "chiefComplaint": "خستگی و بالا بودن آنزیم‌های کبدی در آزمایش",
+      "file": "cases/19_gi-chronic-hepatitis-c.json"
+    },
+    {
+      "caseNumber": 20,
+      "caseId": "gi-alcohol-associated-liver-disease",
+      "disease": "Alcohol-associated Liver Disease",
+      "chiefComplaint": "خستگی مداوم و بزرگ شدن شکم",
+      "file": "cases/20_gi-alcohol-associated-liver-disease.json"
+    },
+    {
+      "caseNumber": 21,
+      "caseId": "gi-mash",
+      "disease": "MASH",
+      "chiefComplaint": "بالا بودن آنزیم‌های کبدی در آزمایش چکاپ",
+      "file": "cases/21_gi-mash.json"
+    },
+    {
+      "caseNumber": 22,
+      "caseId": "gi-acute-liver-failure",
+      "disease": "Acute Liver Failure",
+      "chiefComplaint": "بی‌حالی شدید و تغییر رفتار",
+      "file": "cases/22_gi-acute-liver-failure.json"
+    },
+    {
+      "caseNumber": 23,
+      "caseId": "gi-primary-biliary-cholangitis-pbc",
+      "disease": "Primary Biliary Cholangitis (PBC)",
+      "chiefComplaint": "خارش مداوم پوست",
+      "file": "cases/23_gi-primary-biliary-cholangitis-pbc.json"
+    },
+    {
+      "caseNumber": 24,
+      "caseId": "gi-primary-sclerosing-cholangitis-psc",
+      "disease": "Primary Sclerosing Cholangitis (PSC)",
+      "chiefComplaint": "خستگی و درد مبهم شکم",
+      "file": "cases/24_gi-primary-sclerosing-cholangitis-psc.json"
+    },
+    {
+      "caseNumber": 25,
+      "caseId": "gi-choledocholithiasis",
+      "disease": "Choledocholithiasis",
+      "chiefComplaint": "زردی چشم‌ها",
+      "file": "cases/25_gi-choledocholithiasis.json"
+    },
+    {
+      "caseNumber": 26,
+      "caseId": "gi-acute-alcoholic-pancreatitis",
+      "disease": "Acute Alcoholic Pancreatitis",
+      "chiefComplaint": "درد شدید شکم",
+      "file": "cases/26_gi-acute-alcoholic-pancreatitis.json"
+    },
+    {
+      "caseNumber": 27,
+      "caseId": "gi-acute-cholangitis",
+      "disease": "Acute Cholangitis",
+      "chiefComplaint": "زردی چشم",
+      "file": "cases/27_gi-acute-cholangitis.json"
+    },
+    {
+      "caseNumber": 28,
+      "caseId": "gi-rectal-cancer",
+      "disease": "Rectal Cancer",
+      "chiefComplaint": "مشاهده خون در مدفوع",
+      "file": "cases/28_gi-rectal-cancer.json"
+    },
+    {
+      "caseNumber": 29,
+      "caseId": "gi-acute-gastroenteritis-with-dehydration",
+      "disease": "Acute Gastroenteritis with Dehydration",
+      "chiefComplaint": "استفراغ شدید و بی‌حالی",
+      "file": "cases/29_gi-acute-gastroenteritis-with-dehydration.json"
+    },
+    {
+      "caseNumber": 30,
+      "caseId": "gi-mallory-weiss-syndrome",
+      "disease": "Mallory-Weiss Syndrome",
+      "chiefComplaint": "وجود خون در استفراغ بعد از استفراغ‌های مکرر",
+      "file": "cases/30_gi-mallory-weiss-syndrome.json"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SONIC Case Content Inspector</title>
+<style>
+:root{--bg:#f6f6f4;--panel:#fff;--ink:#1c1f23;--mute:#6b7178;--line:#e4e4e0;--acc:#3d4f6b;--soft:#f0f0ed;
+--ok:#3f8f6b;--warn:#b8832f;--bad:#b5524a;--rev:#5b7aa6;}
+[data-theme=dark]{--bg:#14161a;--panel:#1b1e23;--ink:#e6e7e9;--mute:#8b9199;--line:#2a2e35;--acc:#8fa5c6;--soft:#22262c;
+--ok:#5fb28a;--warn:#d4a24f;--bad:#d77f77;--rev:#86a6d4;}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.75 "Vazirmatn","Segoe UI",Tahoma,system-ui,sans-serif;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}
+.top{display:flex;align-items:center;gap:16px;padding:10px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+.brand{font-weight:700;letter-spacing:.5px}.brand small{color:var(--mute);font-weight:400;margin-inline-start:8px}
+.tabs{display:flex;gap:4px;margin-inline-start:auto}
+.tab,.btn{border:1px solid var(--line);background:transparent;padding:4px 14px;border-radius:6px;cursor:pointer}
+.tab.on,.btn.pri{background:var(--acc);color:var(--panel);border-color:var(--acc)}
+.wrap{flex:1;display:flex;min-height:0}
+aside{width:330px;border-inline-end:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-height:0}
+.sb-h{padding:14px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
+.sb-h input,.sb-h select{width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.cnt{color:var(--mute);font-size:12px}
+#list{overflow:auto;flex:1}
+.item{padding:9px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+.item:hover{background:var(--soft)}.item.on{background:var(--soft);box-shadow:inset 3px 0 0 var(--acc)}
+.item .r{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.nm{font-weight:600;unicode-bidi:plaintext;text-align:start}
+.bar{height:3px;background:var(--line);border-radius:2px;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc);border-radius:2px}
+.snip{font-size:12px;color:var(--mute);margin-top:3px}.snip mark{background:#e9d98a55;color:inherit}
+main{flex:1;overflow:auto;padding:24px 32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+.card h3{margin:0 0 12px;font-size:15px;display:flex;align-items:center;gap:10px}
+.card h3 .k{color:var(--mute);font-weight:400;font-size:12px;direction:ltr}
+h1{margin:0;font-size:22px;unicode-bidi:plaintext;text-align:start}
+.sub{color:var(--mute)}
+.chip{display:inline-block;padding:0 9px;border-radius:10px;font-size:12px;border:1px solid currentColor;direction:ltr;white-space:nowrap}
+.Complete{color:var(--ok)}.Incomplete{color:var(--warn)}.Missing{color:var(--bad)}.Needs{color:var(--rev)}
+.tag{display:inline-block;font-size:11px;padding:0 7px;border-radius:4px;background:var(--soft);color:var(--mute);margin-inline-start:6px}
+table{width:100%;border-collapse:collapse}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:12px}
+tr.click{cursor:pointer}tr.click:hover{background:var(--soft)}
+.mut{color:var(--mute)}.en{unicode-bidi:plaintext;text-align:start}
+.abn{color:var(--bad);font-weight:600}
+.pct{font-size:34px;font-weight:700;color:var(--acc)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:16px}
+.reasons{background:var(--soft);border-radius:8px;padding:10px 14px;margin-top:10px}
+.reasons li{margin:2px 0}
+.cat{unicode-bidi:plaintext;text-align:start;font-weight:600;margin:14px 0 4px;color:var(--acc)}
+.grid{display:grid;grid-template-columns:150px 1fr;gap:6px 16px}.grid dt{color:var(--mute)}.grid dd{margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px}.stat b{display:block;font-size:22px}
+.pv{max-width:760px;margin:0 auto}
+.pv .steps{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+.bubble{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+.bubble.q{border-inline-start:3px solid var(--acc)}
+.opt{display:block;width:100%;text-align:start;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 12px;margin:4px 0;cursor:pointer}
+.opt:hover{background:var(--soft)}.opt.done{opacity:.55}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.ed{width:100%;padding:6px 8px;border:1px solid var(--acc);border-radius:6px;background:var(--bg);resize:vertical;unicode-bidi:plaintext;text-align:start;margin-bottom:4px}
+#toast{position:fixed;bottom:20px;inset-inline-start:20px;background:var(--acc);color:var(--panel);padding:6px 14px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}#toast.err{background:var(--bad)}
+@media(max-width:800px){aside{width:240px}main{padding:16px}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">SONIC<small>Case Content Inspector</small></div>
+  <div class="tabs" id="tabs"></div>
+  <button class="btn" id="editbtn">✎ ویرایش</button>
+  <button class="btn" id="theme">◐</button>
+</div>
+<div class="wrap">
+  <aside>
+    <div class="sb-h">
+      <input id="q" placeholder="جستجو: بیماری، ID، علامت، سؤال، تست…">
+      <select id="fc"></select>
+      <select id="fs">
+        <option value="all">همه‌ی وضعیت‌ها</option>
+        <option value="complete">کامل (۱۰۰٪)</option>
+        <option value="Missing">دارای بخش Missing</option>
+        <option value="Incomplete">دارای بخش Incomplete</option>
+        <option value="Needs Review">دارای بخش Needs Review</option>
+      </select>
+      <div class="cnt" id="cnt"></div>
+    </div>
+    <div id="list"></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast"></div>
+<script>
+const SEC = {scenario:['سناریو بالینی','Scenario'],history:['شرح‌حال','History'],physicalExam:['معاینه فیزیکی','Physical Exam'],
+  investigations:['پاراکلینیک','Investigations'],diagnosis:['تشخیص','Diagnosis & DDx'],management:['درمان','Management'],learning:['محتوای آموزشی','Learning']};
+const SEC_KEYS = Object.keys(SEC);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cls = s => s === 'Needs Review' ? 'Needs' : s;
+const chip = s => `<span class="chip ${cls(s)}">${s}</span>`;
+const nd = t => `<span class="mut">${t || 'ثبت نشده'}</span>`;
+let D, S = {edit:false, mode:'inspect', id:null, q:'', course:'all', status:'all', onlyUnanswered:false, pv:{stage:0, asked:{}}, repType:'all', open:null};
+const $ = id => document.getElementById(id);
+const byId = id => D.cases.find(c => c.id === id);
+
+// ---------- search index ----------
+function buildIndex() {
+  D.idx = {};
+  for (const c of D.cases) {
+    const bank = D.banks[c.course], e = [];
+    const add = (f, t) => t && e.push({f, t});
+    add('ID', c.id); add('نام', c.name + ' ' + c.nameFa); add('سناریو', c.scenario.narrative); add('CC', c.scenario.chiefComplaint);
+    for (const [id, a] of Object.entries(c.history.answers)) { const q = bank.history.find(x => x.id === id); add('شرح‌حال', `${id} ${q ? q.text : ''} → ${a}`); }
+    c.pe.findings.forEach(x => add('معاینه', `${x.key}: ${x.text}`));
+    c.pe.regions.filter(r => !r.implicit && r.text).forEach(r => add('معاینه', `${r.cat}: ${r.text}`));
+    c.inv.results.forEach(x => add('Investigation', `${x.key}: ${x.text}`));
+    bank.history.forEach(q => add('بانک سؤال', `${q.id} ${q.text}`));
+    D.idx[c.id] = e;
+  }
+}
+function visible() {
+  const q = S.q.trim().toLowerCase();
+  return D.cases.map(c => {
+    const a = D.audits[c.id];
+    if (S.course !== 'all' && c.course !== S.course) return null;
+    const st = Object.values(a.sections).map(x => x.status);
+    if (S.status === 'complete' && a.pct !== 100) return null;
+    if (['Missing','Incomplete','Needs Review'].includes(S.status) && !st.includes(S.status)) return null;
+    let hits = [];
+    if (q) {
+      hits = D.idx[c.id].filter(x => x.t.toLowerCase().includes(q));
+      if (!hits.length) return null;
+      const seen = new Set(); hits = hits.filter(h => !seen.has(h.f) && seen.add(h.f)).slice(0, 2);
+    }
+    return {c, a, hits, q};
+  }).filter(Boolean);
+}
+function hl(t, q) {
+  const i = t.toLowerCase().indexOf(q), s = Math.max(0, i - 25);
+  return esc(t.slice(s, i)) + '<mark>' + esc(t.slice(i, i + q.length)) + '</mark>' + esc(t.slice(i + q.length, i + q.length + 50));
+}
+function renderList() {
+  const v = visible();
+  $('cnt').textContent = `${v.length} از ${D.cases.length} بیماری · ${D.cases.length} کیس`;
+  $('list').innerHTML = v.map(({c, a, hits, q}) => `<div class="item ${c.id === S.id ? 'on' : ''}" data-id="${c.id}">
+    <div class="r"><span class="nm">${esc(c.name)}</span><span class="mut" style="font-size:12px">${a.pct}%</span></div>
+    <div class="mut" style="font-size:12px">${c.course} · ${c.id}</div><div class="bar"><i style="width:${a.pct}%"></i></div>
+    ${hits.filter(h => h.f !== 'نام' && h.f !== 'ID').map(h => `<div class="snip">${h.f}: ${hl(h.t, q)}</div>`).join('')}</div>`).join('') || '<div class="empty">موردی یافت نشد</div>';
+}
+
+// ---------- inspector ----------
+function sectionStatusTable(c, a) {
+  return `<table><tr><th>بخش</th><th>وضعیت</th><th>شاخص</th></tr>${SEC_KEYS.map(k => `<tr class="click" data-sec="${k}"><td>${SEC[k][0]} <span class="mut en">${SEC[k][1]}</span></td><td>${chip(a.sections[k].status)}</td><td class="mut en">${a.sections[k].stat}</td></tr>`).join('')}</table>
+  ${S.open ? `<div class="reasons"><b>${SEC[S.open][0]}:</b> ${a.sections[S.open].reasons.length ? '<ul>' + a.sections[S.open].reasons.map(r => `<li>${esc(r)}</li>`).join('') + '</ul>' : 'مشکلی ثبت نشده.'}</div>` : '<div class="mut" style="margin-top:6px;font-size:12px">روی هر ردیف کلیک کنید تا دلیل وضعیت را ببینید.</div>'}`;
+}
+function renderInspect() {
+  const c = byId(S.id); if (!c) return $('main').innerHTML = '<div class="empty">یک بیماری از فهرست انتخاب کنید.</div>';
+  const a = D.audits[c.id], bank = D.banks[c.course], sc = a.sections;
+  const hasHist = Object.keys(c.history.answers).length > 0;
+  const status = (k) => chip(sc[k].status);
+  const E = S.edit, ov = c.overrides || [];
+  const rst = k => ov.includes(k) ? `<button class="btn" data-reset="${esc(k)}" style="padding:0 8px;font-size:11px">بازگردانی</button><span class="tag">ویرایش‌شده</span>` : '';
+  const edt = (k, v, rows = 2, list = false) => `<textarea class="ed" data-k="${esc(k)}" data-list="${list ? 1 : 0}" rows="${rows}">${esc(list ? (v || []).join('\n') : (v || ''))}</textarea>${rst(k)}`;
+  const tg = k => !E && ov.includes(k) ? '<span class="tag">ویرایش‌شده</span>' : '';
+  const lst = (k, arr) => E ? edt(k, arr, 3, true) : (arr.length ? esc(arr.join('، ')) : nd()) + tg(k);
+  const txt = (k, v, rows = 2) => E ? edt(k, v, rows) : (v ? esc(v) : nd()) + tg(k);
+  const histRows = () => {
+    let last = '', out = '';
+    for (const q of bank.history) {
+      const ans = c.history.answers[q.id];
+      if (S.onlyUnanswered && ans) continue;
+      if (q.category !== last) { out += `<tr><td colspan="3" class="cat">${esc(q.category)}</td></tr>`; last = q.category; }
+      const key = c.history.keyQuestions.includes(q.id) ? '<span title="سؤال کلیدی طبق ماتریس بانک">★</span> ' : '';
+      const hk = 'history|' + q.id;
+      const cell = E ? edt(hk, ans || '', 2) : (ans ? esc(ans) + tg(hk) : (hasHist && bank.defaultHistoryAnswer ? `<span class="mut">${esc(bank.defaultHistoryAnswer)}</span><span class="tag">default</span>` : nd('بدون پاسخ')));
+      out += `<tr><td class="mut en">${q.id}</td><td>${key}${esc(q.text)}</td><td>${cell}</td></tr>`;
+    }
+    return out;
+  };
+  const bankRows = (cats, find, hasSrc, empty, ek, raw) => cats.map(k => `<div class="cat">${esc(k.name)}${k.auto ? '<span class="tag">Automatic</span>' : ''}</div><table>${k.items.map(i => {
+    const r = find(i);
+    const view = r || (hasSrc ? `<span class="mut">${empty}</span>` : nd('داده‌ای ثبت نشده'));
+    return `<tr><td style="width:34%" class="en">${esc(i.label)}</td><td>${E && ek ? edt(ek(i), raw(i)) : view + (ek ? tg(ek(i)) : '')}</td></tr>`;
+  }).join('')}</table>`).join('');
+  const peFind = i => {
+    const f = c.pe.findings.find(x => x.bank.includes(i.label));
+    if (f) return esc(f.text);
+    if (c.pe.explicitNormal.includes(i.label)) return '<span class="mut">بدون یافته (نرمال – صریحاً ثبت شده)</span><span class="tag">normal</span>';
+    return null;
+  };
+  const peRows = () => bank.pe.cats.map(k => {
+    const rg = c.pe.regions.find(r => r.cat === k.name);
+    const pek = i => 'pe.item|' + i.label, per = i => c.pe.findings.find(x => x.bank.includes(i.label))?.text || '';
+    if (!rg) return bankRows([k], peFind, c.pe.hasSource, 'No specific finding', pek, per);
+    if (E) return `<div class="cat">${esc(k.name)}</div>${edt('pe.region|' + k.name, rg.implicit ? '' : rg.text, 3)}<div class="mut en" style="font-size:12px">${k.items.map(i => esc(i.label)).join(' · ')}</div>`;
+    return `<div class="cat">${esc(k.name)}${k.auto ? '<span class="tag">Automatic</span>' : ''}</div><div class="bubble" style="margin:4px 0;white-space:pre-wrap">${rg.implicit ? nd('ثبت صریح ندارد — کلیدی برای این ناحیه در داده نیست (فرض: نرمال)') : esc(rg.text)}${rg.normal && !rg.implicit ? '<span class="tag">normal</span>' : ''}${tg('pe.region|' + k.name)}</div><div class="mut en" style="font-size:12px">${k.items.map(i => esc(i.label)).join(' · ')}</div>`;
+  }).join('');
+  const invFind = i => { const r = c.inv.results.find(x => x.bank.includes(i.label)); return r ? (r.abnormal ? `<span class="abn">${esc(r.text)}</span>` : esc(r.text)) : null; };
+  const unmatched = (list) => list.filter(x => !x.bank.length).map(x => `<div class="reasons">آیتم بدون تطابق با بانک: <b class="en">${esc(x.key)}</b></div>`).join('');
+  const D_ = c.diagnosis;
+  const mgmtKeys = [['initial','Initial management'],['definitive','Definitive management'],['medications','Medications'],['procedures','Procedures'],['followUp','Follow-up'],['complications','Complications']];
+  $('main').innerHTML = `
+  <div class="head"><div><h1>${esc(c.name)}</h1><div class="sub">${esc(c.nameFa)} <span class="tag">${c.course}</span><span class="tag">${c.id}</span></div></div>
+    <div style="text-align:end"><div class="pct">${a.pct}%</div><div class="mut" style="font-size:12px">میزان تکمیل</div><div style="margin-top:6px"><button class="btn" data-export="${c.id}">⬇ خروجی JSON</button></div></div></div>
+  ${E ? '<div class="reasons" style="margin-bottom:12px">حالت ویرایش فعال است: با خروج از هر فیلد، تغییر خودکار در data/overrides ذخیره می‌شود. فایل‌های منبع دست نمی‌خورند.</div>' : ''}
+  <div class="card"><h3>وضعیت بخش‌ها <span class="k">Content audit</span></h3>${sectionStatusTable(c, a)}</div>
+
+  <div class="card"><h3>A. اطلاعات بیماری <span class="k">Disease Information</span></h3><dl class="grid">
+    <dt>نام</dt><dd class="en">${esc(c.name)}</dd><dt>دوره</dt><dd>${c.course}</dd>
+    <dt>Difficulty</dt><dd>${txt('info.difficulty', c.info.difficulty, 1)}</dd><dt>Category</dt><dd>${txt('info.category', c.info.category, 1)}</dd>
+    <dt>Primary diagnosis</dt><dd class="en">${esc(c.info.primaryDiagnosis)} <span class="tag">برگرفته از عنوان کیس</span></dd>
+    <dt>Related diagnoses</dt><dd>${lst('info.relatedDiagnoses', c.info.relatedDiagnoses)}</dd></dl></div>
+
+  <div class="card"><h3>B. سناریو بالینی <span class="k">Clinical Scenario</span> ${status('scenario')}</h3><dl class="grid">
+    <dt>Chief complaint</dt><dd>${txt('scenario.chiefComplaint', c.scenario.chiefComplaint, 1)}</dd>
+    <dt>History of present illness</dt><dd style="white-space:pre-wrap">${txt('scenario.narrative', c.scenario.narrative, 6)}</dd>
+    ${['Past medical history','Current medications','Addictions','Allergies','Family history','Case summary'].map(k => `<dt>${k}</dt><dd>${nd('به‌صورت فیلد جدا ثبت نشده')}</dd>`).join('')}</dl></div>
+
+  <div class="card"><h3>C. بانک شرح‌حال <span class="k">History Bank</span> ${status('history')}
+    <label style="margin-inline-start:auto;font-weight:400;font-size:12px"><input type="checkbox" id="unans" ${S.onlyUnanswered ? 'checked' : ''}> فقط بی‌پاسخ‌ها</label></h3>
+    <div class="mut" style="margin-bottom:6px">${Object.keys(c.history.answers).length} پاسخ صریح از ${bank.history.length} سؤال${bank.defaultHistoryAnswer && hasHist ? ' — بقیه طبق قاعده‌ی فایل منبع پاسخ پیش‌فرض می‌گیرند' : ''}</div>
+    <table><tr><th>ID</th><th>سؤال</th><th>پاسخ</th></tr>${histRows()}</table></div>
+
+  <div class="card"><h3>D. معاینه فیزیکی <span class="k">Physical Examination</span> ${status('physicalExam')}</h3>
+    ${c.pe.regions.length ? '<div class="mut" style="margin-bottom:6px">یافته‌ها در داده‌ی منبع در سطح «ناحیه» ثبت شده‌اند، نه برای هر آیتم جدا.</div>' : ''}${peRows()}${unmatched(c.pe.findings)}</div>
+
+  <div class="card"><h3>E. Investigations ${status('investigations')}</h3>
+    ${bankRows(D.banks[c.course].inv.cats, invFind, c.inv.hasSource, esc(c.inv.otherText || 'No specific finding / WNL'), i => 'inv.item|' + i.label, i => c.inv.results.find(x => x.bank.includes(i.label))?.text || '')}${unmatched(c.inv.results)}
+    <div class="mut" style="margin-top:10px">Reference range: در داده‌ی منبع ثبت نشده (طبق فایل منبع جزو بانک است نه کیس).</div>
+    ${c.inv.expectedTests.length ? `<div class="reasons"><b>تست‌های تشخیصی مورد انتظار (ماتریس بانک):</b> <span class="en">${esc(c.inv.expectedTests.join('، '))}</span>${c.inv.trap ? `<br><b>تله / نرمال:</b> ${esc(c.inv.trap)}` : ''}</div>` : ''}</div>
+
+  <div class="card"><h3>F. تشخیص <span class="k">Diagnosis</span> ${status('diagnosis')}</h3><dl class="grid">
+    <dt>Primary</dt><dd class="en">${E ? edt('diagnosis.primary', D_.primary, 1) : esc(D_.primary) + (ov.includes('diagnosis.primary') ? tg('diagnosis.primary') : ' <span class="tag">برگرفته از عنوان کیس</span>')}</dd>
+    <dt>Differentials</dt><dd>${lst('diagnosis.differentials', D_.differentials)}</dd>
+    <dt>Supporting evidence</dt><dd>${lst('diagnosis.supporting', D_.supporting)}</dd>
+    <dt>Contradictory evidence</dt><dd>${lst('diagnosis.contradictory', D_.contradictory)}</dd></dl></div>
+
+  <div class="card"><h3>G. Management ${status('management')}</h3><dl class="grid">${mgmtKeys.map(([k, l]) => `<dt>${l}</dt><dd>${lst('management.' + k, c.management[k])}</dd>`).join('')}</dl></div>
+
+  <div class="card"><h3>H. محتوای آموزشی <span class="k">Learning Content</span> ${status('learning')}</h3><dl class="grid">
+    ${['pearls','explanations','takeaways','references'].map(k => `<dt>${k}</dt><dd>${lst('learning.' + k, c.learning[k])}</dd>`).join('')}</dl></div>`;
+}
+
+// ---------- preview ----------
+const STAGES = ['معرفی کیس', 'شرح‌حال', 'معاینه', 'Investigation', 'تشخیص و درمان'];
+function renderPreview() {
+  const c = byId(S.id); if (!c) return $('main').innerHTML = '<div class="empty">یک بیماری انتخاب کنید.</div>';
+  const bank = D.banks[c.course], st = S.pv.stage, asked = S.pv.asked;
+  const hasHist = Object.keys(c.history.answers).length > 0;
+  const steps = `<div class="steps">${STAGES.map((s, i) => `<button class="tab ${i === st ? 'on' : ''}" data-stage="${i}">${i + 1}. ${s}</button>`).join('')}</div>`;
+  let body = '';
+  if (st === 0) body = `<div class="bubble"><div class="mut" style="font-size:12px">بیمار</div><div style="white-space:pre-wrap">${esc(c.scenario.narrative)}</div></div>
+    <div class="bubble q"><b>Chief complaint:</b> ${c.scenario.chiefComplaint ? esc(c.scenario.chiefComplaint) : nd('ثبت نشده — در SONIC نمایش داده نمی‌شود')}</div>`;
+  if (st === 1) {
+    let last = '';
+    body = bank.history.map(q => {
+      const h = (q.category !== last ? `<div class="cat">${esc(q.category)}</div>` : ''); last = q.category;
+      const k = 'h' + q.id, done = asked[k];
+      const ans = c.history.answers[q.id] || (hasHist && bank.defaultHistoryAnswer ? bank.defaultHistoryAnswer : null);
+      return h + `<button class="opt ${done ? 'done' : ''}" data-ask="${k}">${esc(q.text)}</button>` +
+        (done ? `<div class="bubble">${ans ? esc(ans) : nd('پاسخی برای این سؤال در داده‌ها وجود ندارد')}</div>` : '');
+    }).join('');
+  }
+  if (st === 2 || st === 3) {
+    const peMode = st === 2, cats = peMode ? bank.pe.cats : bank.inv.cats, has = peMode ? c.pe.hasSource : c.inv.hasSource;
+    body = cats.map(k => { const rg = peMode && c.pe.regions.find(r => r.cat === k.name);
+      if (rg) { const key = 'pc' + k.name, done = asked[key] || k.auto; return `<div class="cat">${esc(k.name)}</div><button class="opt ${done ? 'done' : ''}" data-ask="${esc(key)}">${esc(k.items.slice(0, 4).map(i => i.label).join(' · '))}${k.items.length > 4 ? ' …' : ''} <span class="tag">ناحیه</span></button>` + (done ? `<div class="bubble" style="white-space:pre-wrap">${rg.implicit ? 'No specific finding' : esc(rg.text)}</div>` : ''); }
+      return `<div class="cat">${esc(k.name)}</div>` + k.items.map(i => {
+      const key = (peMode ? 'p' : 'i') + i.label, done = asked[key] || (peMode && k.auto);
+      let res;
+      if (peMode) { const f = c.pe.findings.find(x => x.bank.includes(i.label)); res = f ? esc(f.text) : (c.pe.explicitNormal.includes(i.label) ? 'بدون یافته (نرمال)' : (has ? 'No specific finding' : null)); }
+      else { const r = c.inv.results.find(x => x.bank.includes(i.label)); res = r ? (r.abnormal ? `<span class="abn">${esc(r.text)}</span>` : esc(r.text)) : (has ? esc(c.inv.otherText || 'No specific finding / WNL') : null); }
+      return `<button class="opt ${done ? 'done' : ''}" data-ask="${key}"><span class="en">${esc(i.label)}</span></button>` + (done ? `<div class="bubble">${res || nd('داده‌ای ثبت نشده')}</div>` : '');
+    }).join(''); }).join('');
+  }
+  if (st === 4) {
+    const rev = asked.dx;
+    body = `<button class="opt" data-ask="dx">نمایش تشخیص نهایی</button>` + (rev ? `<div class="bubble q"><b>Diagnosis:</b> <span class="en">${esc(c.diagnosis.primary)}</span><br>
+      <b>Differentials:</b> ${c.diagnosis.differentials.length ? esc(c.diagnosis.differentials.join('، ')) : nd()}</div>
+      <div class="bubble"><b>Management:</b> ${Object.values(c.management).some(a => a.length) ? '' : nd('هیچ محتوای Management در داده‌ها وجود ندارد — این مرحله در SONIC خالی نمایش داده می‌شود')}${Object.entries(c.management).filter(([, v]) => v.length).map(([k, v]) => `<div><b>${k}:</b> ${esc(v.join('، '))}</div>`).join('')}</div>` : '');
+  }
+  $('main').innerHTML = `<div class="pv"><h1 style="margin-bottom:4px">${esc(c.name)}</h1><div class="sub" style="margin-bottom:14px">حالت پیش‌نمایش — داده‌ی واقعی بدون افزودن محتوا <button class="btn" data-export="${c.id}" style="margin-inline-start:10px">⬇ خروجی JSON</button></div>${steps}${body}</div>`;
+}
+
+// ---------- audit report ----------
+const download = (name, text, type) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; a.click(); };
+function exportReport(fmt) {
+  const R = D.report, rows = D.cases.map(c => ({id: c.id, course: c.course, name: c.name, pct: D.audits[c.id].pct, ...Object.fromEntries(SEC_KEYS.map(k => [k, D.audits[c.id].sections[k].status]))}));
+  if (fmt === 'json') return download('sonic-audit.json', JSON.stringify({generated: D.generated, rules: D.rules, cases: rows, findings: R.findings}, null, 2), 'application/json');
+  if (fmt === 'csv') {
+    const q = v => '"' + String(v).replace(/"/g, '""') + '"';
+    const h = ['id', 'course', 'name', 'pct', ...SEC_KEYS];
+    return download('sonic-audit.csv', '\ufeff' + [h.join(','), ...rows.map(r => h.map(k => q(r[k])).join(','))].join('\n'), 'text/csv');
+  }
+  const md = `# SONIC Content Audit\n\nGenerated: ${D.generated}\n\n| Case | Course | % | ${SEC_KEYS.join(' | ')} |\n|---|---|---|${SEC_KEYS.map(() => '---').join('|')}|\n${rows.map(r => `| ${r.name} | ${r.course} | ${r.pct} | ${SEC_KEYS.map(k => r[k]).join(' | ')} |`).join('\n')}\n\n## Findings\n\n${R.findings.map(f => `- [${f.severity}] ${f.type} (${f.course}${f.caseId ? ', ' + f.caseId : ''}): ${f.message}`).join('\n')}\n`;
+  download('sonic-audit.md', md, 'text/markdown');
+}
+function renderAudit() {
+  const R = D.report, n = D.cases.length;
+  const tally = s => D.cases.reduce((a, c) => a + SEC_KEYS.filter(k => D.audits[c.id].sections[k].status === s).length, 0);
+  const avg = Math.round(D.cases.reduce((a, c) => a + D.audits[c.id].pct, 0) / n);
+  const f = S.repType === 'all' ? R.findings : R.findings.filter(x => x.type === S.repType);
+  $('main').innerHTML = `
+  <div class="head"><h1>گزارش ممیزی داده‌ها</h1><div><button class="btn" data-exp="md">Markdown</button> <button class="btn" data-exp="csv">CSV</button> <button class="btn" data-exp="json">JSON</button></div></div>
+  <div class="stats"><div class="stat"><b>${n}</b>کیس</div><div class="stat"><b>${avg}%</b>میانگین تکمیل</div>
+    ${['Complete','Incomplete','Needs Review','Missing'].map(s => `<div class="stat"><b class="${cls(s)}">${tally(s)}</b>${s} (بخش)</div>`).join('')}</div>
+  <div class="card"><h3>وضعیت همه‌ی کیس‌ها</h3><table><tr><th>کیس</th><th>%</th>${SEC_KEYS.map(k => `<th>${SEC[k][1]}</th>`).join('')}</tr>
+    ${D.cases.map(c => { const a = D.audits[c.id]; return `<tr class="click" data-open="${c.id}"><td class="en">${esc(c.name)} <span class="tag">${c.id}</span></td><td>${a.pct}</td>${SEC_KEYS.map(k => `<td>${chip(a.sections[k].status)}</td>`).join('')}</tr>`; }).join('')}</table></div>
+  <div class="card"><h3>یافته‌های کیفیت داده <span class="k">${R.findings.length} findings</span>
+    <select id="rt" style="margin-inline-start:auto"><option value="all">همه</option>${Object.entries(R.byType).map(([t, k]) => `<option value="${t}" ${S.repType === t ? 'selected' : ''}>${t} (${k})</option>`).join('')}</select></h3>
+    <table><tr><th>نوع</th><th>سطح</th><th>کیس</th><th>پیام</th></tr>${f.slice(0, 400).map(x => `<tr><td class="en">${x.type}</td><td>${x.severity}</td><td class="en">${esc(x.caseId || x.course)}</td><td>${esc(x.message)}</td></tr>`).join('')}</table>
+    ${f.length > 400 ? `<div class="mut">فقط ۴۰۰ مورد اول نمایش داده شد؛ فایل خروجی کامل است.</div>` : ''}</div>
+  <div class="card"><h3>قواعد تکمیل <span class="k">data/rules.json</span></h3><pre class="en" style="margin:0;white-space:pre-wrap">${esc(JSON.stringify(D.rules, null, 2))}</pre></div>`;
+}
+
+// ---------- export / edit ----------
+function caseExport(c) {
+  const bank = D.banks[c.course], a = D.audits[c.id], hasHist = Object.keys(c.history.answers).length > 0;
+  return {
+    schema: 'sonic-case-export/1', exportedAt: new Date().toISOString(), id: c.id, course: c.course, number: c.num,
+    disease: { name: c.name, nameFa: c.nameFa, ...c.info }, scenario: c.scenario,
+    history: bank.history.map(q => ({ id: q.id, category: q.category, question: q.text, answer: c.history.answers[q.id] ?? null,
+      answerSource: c.history.answers[q.id] ? 'explicit' : (hasHist && bank.defaultHistoryAnswer ? 'default' : 'none'), keyQuestion: c.history.keyQuestions.includes(q.id) })),
+    physicalExamination: bank.pe.cats.map(k => { const rg = c.pe.regions.find(r => r.cat === k.name);
+      return { category: k.name, regionFinding: rg && !rg.implicit ? rg.text : null,
+        items: k.items.map(i => ({ item: i.label, finding: c.pe.findings.find(x => x.bank.includes(i.label))?.text ?? (c.pe.explicitNormal.includes(i.label) ? 'normal' : null) })) }; }),
+    investigations: { otherItems: c.inv.otherText, categories: bank.inv.cats.map(k => ({ category: k.name, items: k.items.map(i => ({ item: i.label, result: c.inv.results.find(x => x.bank.includes(i.label))?.text ?? null })) })), expectedTests: c.inv.expectedTests, trap: c.inv.trap },
+    diagnosis: c.diagnosis, management: c.management, learning: c.learning,
+    audit: { percent: a.pct, sections: a.sections }, issues: c.issues, editedFields: c.overrides || [],
+  };
+}
+let toastT;
+function toast(m, err) { const t = $('toast'); t.textContent = m; t.className = 'on' + (err ? ' err' : ''); clearTimeout(toastT); toastT = setTimeout(() => t.className = '', 1800); }
+async function reload() {
+  const y = $('main').scrollTop, r = await fetch('/api/data'); D = await r.json(); buildIndex();
+  renderList(); renderMain(); $('main').scrollTop = y;
+}
+async function saveField(key, value) {
+  try {
+    const r = await fetch('/api/override', { method: 'PUT', headers: { 'content-type': 'application/json', 'x-sonic-edit': '1' }, body: JSON.stringify({ caseId: S.id, key, value }) });
+    if (!r.ok) throw new Error((await r.json()).error || r.status);
+    await reload(); toast(value === null ? 'بازگردانی شد' : 'ذخیره شد');
+  } catch (e) { toast('خطا در ذخیره: ' + e.message, true); }
+}
+
+// ---------- wiring ----------
+function renderMain() { ({inspect: renderInspect, preview: renderPreview, audit: renderAudit})[S.mode](); }
+function renderTabs() { $('tabs').innerHTML = [['inspect', 'بازرسی'], ['preview', 'پیش‌نمایش کیس'], ['audit', 'گزارش ممیزی']].map(([k, l]) => `<button class="tab ${S.mode === k ? 'on' : ''}" data-mode="${k}">${l}</button>`).join(''); }
+function select(id) { S.id = id; S.open = null; S.pv = {stage: 0, asked: {}}; if (S.mode === 'audit') S.mode = 'inspect'; renderTabs(); renderList(); renderMain(); }
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-id],[data-mode],[data-sec],[data-stage],[data-ask],[data-exp],[data-open],[data-export],[data-reset]'); if (!t) return;
+  const d = t.dataset;
+  if (d.id) select(d.id);
+  else if (d.mode) { S.mode = d.mode; renderTabs(); renderMain(); }
+  else if (d.sec) { S.open = S.open === d.sec ? null : d.sec; renderMain(); }
+  else if (d.stage) { S.pv.stage = +d.stage; renderMain(); }
+  else if (d.ask) { S.pv.asked[d.ask] = true; const y = $('main').scrollTop; renderMain(); $('main').scrollTop = y; }
+  else if (d.exp) exportReport(d.exp);
+  else if (d.export) { const c = byId(d.export); download(c.id + '.json', JSON.stringify(caseExport(c), null, 2), 'application/json'); }
+  else if (d.reset) saveField(d.reset, null);
+  else if (d.open) { S.mode = 'inspect'; select(d.open); }
+});
+document.addEventListener('change', e => {
+  if (e.target.classList.contains('ed')) { const v = e.target.value; return saveField(e.target.dataset.k, e.target.dataset.list === '1' ? v.split('\n').map(x => x.trim()).filter(Boolean) : v); }
+  if (e.target.id === 'unans') { S.onlyUnanswered = e.target.checked; renderMain(); }
+  if (e.target.id === 'rt') { S.repType = e.target.value; renderMain(); }
+});
+$('q').oninput = e => { S.q = e.target.value; renderList(); };
+$('fc').onchange = e => { S.course = e.target.value; renderList(); };
+$('fs').onchange = e => { S.status = e.target.value; renderList(); };
+$('editbtn').onclick = () => { S.edit = !S.edit; $('editbtn').classList.toggle('pri', S.edit); if (S.edit && S.mode !== 'inspect') { S.mode = 'inspect'; renderTabs(); } renderMain(); };
+$('theme').onclick = () => { const d = document.documentElement; d.dataset.theme = d.dataset.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('sonic-theme', d.dataset.theme); };
+if (localStorage.getItem('sonic-theme')) document.documentElement.dataset.theme = localStorage.getItem('sonic-theme');
+else if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+
+fetch('/api/data').then(r => r.json()).then(d => {
+  D = d; buildIndex();
+  $('fc').innerHTML = '<option value="all">همه‌ی دوره‌ها</option>' + D.courses.map(c => `<option>${c}</option>`).join('');
+  const h = new URLSearchParams(location.search).get('case'); if (h && byId(h)) S.id = h;
+  renderTabs(); renderList(); renderMain();
+}).catch(e => $('main').innerHTML = '<div class="empty">خطا در بارگذاری داده: ' + esc(e) + '</div>');
+</script>
+</body>
+</html>

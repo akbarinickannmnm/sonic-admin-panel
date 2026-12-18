@@ -1,0 +1,14 @@
+{
+  "name": "sonic-case-inspector",
+  "version": "1.0.0",
+  "description": "Standalone content inspection & QC tool for SONIC cases",
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "extract": "node scripts/extract.mjs"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "category": "0. General Investigations",
+    "items": [
+      "CBC",
+      "CRP / ESR",
+      "Renal Function & Electrolytes",
+      "Blood Glucose",
+      "PT/INR",
+      "Albumin & Total Protein",
+      "Iron Studies"
+    ]
+  },
+  {
+    "category": "1. Esophagus",
+    "items": [
+      "Esophageal Manometry (HRM)",
+      "Esophageal pH Monitoring",
+      "Timed Barium Esophagram",
+      "Upper GI Endoscopy (EGD)",
+      "Esophageal Biopsy"
+    ]
+  },
+  {
+    "category": "2. Stomach & Duodenum",
+    "items": [
+      "H. pylori Urea Breath Test (UBT)",
+      "H. pylori Stool Antigen Test",
+      "Gastric Biopsy",
+      "Duodenal Biopsy"
+    ]
+  },
+  {
+    "category": "3. Small & Large Intestine",
+    "items": [
+      "Stool Analysis",
+      "Stool Culture",
+      "Ova & Parasite Examination",
+      "Fecal Calprotectin",
+      "Fecal Immunochemical Test (FIT)",
+      "C. difficile Testing",
+      "Celiac Serology",
+      "Colonoscopy",
+      "MR Enterography",
+      "Capsule Endoscopy",
+      "Colorectal Biopsy",
+      "Hydrogen Breath Test"
+    ]
+  },
+  {
+    "category": "4. Liver",
+    "items": [
+      "Liver Function Tests (LFTs)",
+      "Viral Hepatitis Panel",
+      "Autoimmune Liver Panel",
+      "Ceruloplasmin",
+      "Serum Ammonia",
+      "Acetaminophen Level",
+      "Liver Ultrasound",
+      "FibroScan",
+      "Liver Biopsy"
+    ]
+  },
+  {
+    "category": "5. Biliary System & Pancreas",
+    "items": [
+      "Serum Lipase",
+      "Serum Amylase",
+      "Abdominal Ultrasound",
+      "MRCP",
+      "CT Abdomen",
+      "Endoscopic Ultrasound (EUS)",
+      "ERCP"
+    ]
+  }
+]

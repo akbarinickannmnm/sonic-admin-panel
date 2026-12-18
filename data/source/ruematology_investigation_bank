@@ -1,0 +1,125 @@
+# SONIC Rheumatology: Investigation Bank
+
+## اصول طراحی
+
+1. **یک کاتالوگ مشترک برای هر ۲۴ کیس.** هر کیس فقط نتیجه‌ی تست‌های مرتبط با خودش را دارد و بقیه «بدون یافته‌ی اختصاصی» نمایش داده می‌شوند.
+2. **دسته‌بندی بر اساس منطق بالینی انتخاب تست است، نه فهرست آزمایشگاه.** دسته‌ها با GI هم‌راستا هستند: General، Serology، Micro، Imaging، Specialized.
+3. **هر آیتم باید تشخیص یک کیس را تأیید کند یا تله‌ی آن را فعال کند.** تست بدون کیس حذف شد.
+4. **تست‌های عمومی با همان نام GI ثبت شده‌اند** (CBC، CRP / ESR، Renal Function & Electrolytes، Blood Glucose، Albumin & Total Protein، LFTs، Viral Hepatitis Panel). اگر روزی بانک‌ها یکی شوند، duplicate ایجاد نمی‌شود.
+
+---
+
+## ساختار نهایی (۶۱ آیتم، ۷ دسته)
+
+### 0. General Investigations
+- CBC with Differential
+- CRP / ESR
+- Renal Function & Electrolytes
+- Blood Glucose
+- Albumin & Total Protein
+- Liver Function Tests (AST، ALT، ALP، GGT، Bilirubin)
+- Creatine Kinase (CK)
+- TSH
+- Urinalysis with Microscopy
+- Urine Protein Quantification (UPCR / 24h)
+
+### 1. Immunology & Serology
+- ANA
+- Anti-dsDNA
+- ENA Panel (Ro/SSA، La/SSB، Sm، RNP)
+- SSc-specific Antibodies (Scl-70، Centromere، RNA Pol III)
+- Complement (C3، C4)
+- Antiphospholipid Antibodies
+- Rheumatoid Factor (RF)
+- Anti-CCP
+- ANCA (IIF + MPO/PR3)
+- Anti-GBM Antibody
+- HLA-B27
+
+### 2. Joint Fluid & Microbiology
+- Synovial Fluid Analysis (cell count، differential)
+- Synovial Fluid Crystal Examination
+- Synovial Fluid Gram Stain & Culture
+- Blood Culture
+- Viral Hepatitis Panel (HBV، HCV)
+- Chlamydia / Gonorrhea NAAT
+- Sputum Smear & Culture (AFB)
+
+### 3. Bone & Metabolic
+- Serum Uric Acid
+- Calcium, Phosphate & Magnesium
+- 25-OH Vitamin D
+- Parathyroid Hormone (PTH)
+- Serum Protein Electrophoresis (SPEP)
+
+### 4. Musculoskeletal Imaging
+- X-ray Hands & Wrists
+- X-ray Feet & Ankles
+- X-ray Knee
+- X-ray Pelvis & Sacroiliac Joints
+- X-ray Spine (Thoracolumbar)
+- Musculoskeletal Ultrasound
+- MRI Sacroiliac Joints
+- Bone Scan (Tc-99m)
+- DEXA (Bone Mineral Density)
+
+### 5. Cardiopulmonary, Sinus & Vascular
+- Chest X-ray
+- HRCT Chest
+- CT Sinuses
+- Echocardiography
+- ECG
+- Temporal Artery Ultrasound
+- Arterial Doppler & Ankle-Brachial Index (ABI)
+- CT / MR Angiography
+- Conventional Angiography (DSA)
+
+### 6. Specialized Tests & Biopsies
+- Nailfold Capillaroscopy
+- Pulmonary Function Tests (Spirometry + DLCO)
+- Nerve Conduction Study / EMG
+- Slit-Lamp Examination
+- Schirmer Test
+- Temporal Artery Biopsy
+- Kidney Biopsy
+- Skin Biopsy
+- Minor Salivary Gland Biopsy
+- Upper Airway (Nasal/Sinus) Biopsy
+
+---
+
+## ماتریس پوشش: هر بیماری
+
+«تله / نرمال» یعنی تستی که اشتباه تفسیر می‌شود یا عمداً نتیجه‌ی غیرتشخیصی دارد.
+
+| بیماری | تست‌های تشخیصی (غیرطبیعی) | تله / نرمال |
+|---|---|---|
+| Gout | Synovial Crystal Exam، Synovial Analysis، Uric Acid، MSK US | Uric Acid در حمله ممکن است نرمال باشد. Gram/Culture را باید برای رد septic هم زد. |
+| CPPD | Synovial Crystal Exam، X-ray Wrist (chondrocalcinosis)، Ca/Phos/Mg | بیمار بعد از بستری تب‌دار است. بدون Gram/Culture و Blood Culture نمی‌توان septic را رد کرد. |
+| Septic Arthritis | Synovial Analysis، Gram/Culture، Blood Culture، CBC، CRP/ESR | وجود کریستال عفونت را رد نمی‌کند. X-ray اولیه معمولاً نرمال است. |
+| Reactive Arthritis | CRP/ESR، HLA-B27، NAAT، X-ray Foot/Ankle (spur)، MSK US | RF/CCP منفی. HLA-B27 حمایتی است، نه تشخیصی. |
+| RA | Anti-CCP، RF، CRP/ESR، X-ray Hands & Feet، MSK US | X-ray در شروع نرمال است. RF اختصاصی نیست. |
+| AS | MRI SI Joints، X-ray Pelvis/SI، HLA-B27، CRP/ESR | X-ray اولیه نرمال می‌ماند و MRI زودتر مثبت می‌شود. تصویربرداری ستون کمری لازم نیست (تله‌ی «سیاتیک»). |
+| JIA | CRP/ESR، ANA، X-ray Knee، MSK US، Slit-Lamp | RF اغلب منفی. ANA مثبت یعنی ریسک uveitis، پس Slit-Lamp لازم است. |
+| SLE | ANA، Anti-dsDNA، ENA (Sm)، Complement، Urinalysis، UPCR، Renal Function، Kidney Biopsy، CBC | CBC و TSH نرمال (در خود سناریو هم آمده). ANA حساس است ولی اختصاصی نیست. Urinalysis کلید نفریت است. |
+| Sjögren | Anti-Ro/La، Schirmer، Minor Salivary Biopsy، RF، ANA | سرولوژی مثبت ممکن است بیوپسی را غیرضروری کند. |
+| Systemic Sclerosis | ANA، SSc Antibodies، Nailfold Capillaroscopy، HRCT، PFT (DLCO)، Echo | Chest X-ray نرمال ILD را رد نمی‌کند. |
+| Pes Anserine Bursitis | MSK US (در صورت نیاز) | CRP/ESR، X-ray و سرولوژی نرمال یا فقط OA خفیف. کیس «محدودیت در درخواست» را می‌سنجد. |
+| De Quervain | MSK US (اختیاری) | همه‌ی آزمایش‌ها نرمال. تشخیص بالینی است. |
+| Paget Disease | ALP ↑ با GGT نرمال، Bone Scan، X-ray Pelvis | Ca و Phos نرمال. LFT برای تفکیک منشأ استخوانی از کبدی. |
+| Osteomalacia | 25-OH D ↓، Phos ↓، ALP ↑، PTH ↑، X-ray Pelvis (Looser zones)، DEXA | DEXA پایین علت را نشان نمی‌دهد. CK نرمال، پس myopathy عضلانی نیست. |
+| Osteoporosis | X-ray Spine (شکستگی)، DEXA، Ca/Phos، 25-OH D، PTH | شکستگی فشاری با ضربه‌ی کم به‌خودی‌خود تشخیص است. SPEP و ESR برای رد myeloma هستند. |
+| Buerger | ABI / Arterial Doppler، CT/MR Angiography یا DSA (corkscrew collaterals) | ANA، Complement، Glucose و Echo طبیعی. تشخیص با رد سایر علل است. |
+| Kawasaki | Echocardiography، CBC، CRP/ESR، LFT/Albumin، Urinalysis (sterile pyuria)، ECG | Echo هفته‌ی اول ممکن است نرمال باشد. Blood Culture برای رد sepsis. تست اختصاصی وجود ندارد. |
+| PAN | CT/MR Angiography یا DSA (microaneurysm)، Hepatitis B، Skin Biopsy، CRP/ESR | ANCA منفی. Urinalysis معمولاً بدون GN. |
+| EGPA | CBC (eosinophilia)، ANCA (MPO)، Chest X-ray/HRCT، CT Sinuses، NCS/EMG، Echo، Skin Biopsy | ANCA فقط در حدود ۳۰ تا ۴۰٪ مثبت است. دریافت steroid ائوزینوفیلی را پنهان می‌کند. |
+| MPA | ANCA (MPO)، Urinalysis (RBC casts)، Renal Function، UPCR، Kidney Biopsy | Complement نرمال (pauci-immune). Anti-GBM برای رد Goodpasture. |
+| GPA | ANCA (PR3)، CT Sinuses، HRCT / Chest X-ray، Upper Airway Biopsy، Urinalysis | Sputum AFB برای رد TB. |
+| Takayasu | CT/MR Angiography، Arterial Doppler، CRP/ESR، Echo | ESR نرمال فعالیت را رد نمی‌کند. |
+| Behçet | Slit-Lamp، CRP/ESR (غیراختصاصی) | ANA، RF و ANCA منفی. تست تأییدی آزمایشگاهی وجود ندارد (Pathergy در PE). |
+| GCA | CRP/ESR، CBC، Temporal Artery US، Temporal Artery Biopsy | Biopsy منفی رد نمی‌کند (skip lesions). CK نرمال برای رد myositis. شروع steroid را نباید به تست‌ها موکول کرد. |
+
+
+
+
+

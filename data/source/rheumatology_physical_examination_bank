@@ -1,0 +1,97 @@
+# SONIC Rheumatology: Physical Examination Bank
+
+## اصول طراحی (کوتاه)
+
+1. **یک بانک مشترک برای همه کیس‌ها** (مثل گوارش). دانشجو آیتم را درخواست می‌کند و سیستم یافته‌ی همان کیس را نشان می‌دهد.
+2. **معاینه‌ی مفصل region-based است، نه مفصل به مفصل و نه سه‌مرحله‌ای.** هر ناحیه (مثلاً Knee) یک آیتم است و inspection، palpation و ROM داخلش ادغام شده‌اند. تصمیم بالینی واقعی «کجا را معاینه کنم» است، نه «اول look یا feel». اگر هر مرحله جدا شود بانک بدون ارزش آموزشی دو برابر می‌شود.
+3. **هر آیتم باید حداقل در یک کیس یافته‌ی تشخیصی داشته باشد یا نقش تله/تشخیص افتراقی بازی کند.** آیتم بدون کیس (Lachman، McMurray، Tinel و...) حذف شد.
+4. **آیتم‌هایی که تله‌ی تشخیصی کیس‌ها را فعال می‌کنند عمداً نگه داشته شده‌اند:** مثلاً Straight Leg Raise برای AS که «سیاتیک» تشخیص داده شده، Gait برای waddling در Osteomalacia، و Bilateral Arm BP برای Takayasu.
+
+---
+
+## ساختار نهایی (۴۰ آیتم، ۷ دسته)
+
+### 1. Vital Signs & Initial Observations — *Automatic Display*
+- Vital Signs
+- General Appearance (toxic، بی‌قرار، cachexia، pallor، حالت ظاهری)
+
+### 2. Head, Eyes, ENT & Oral
+- Eye Examination (قرمزی، ترشح، فتوفوبیا، uveitis/hypopyon، scleritis، visual acuity)
+- Fundoscopy
+- Nasal Examination
+- Oral Cavity Examination
+- Salivary Gland (Parotid) Examination
+- Temporal Artery & Scalp Examination
+- Lymph Node Examination
+
+### 3. Skin, Nails & Subcutaneous
+- Skin Examination (rash، purpura، livedo، erythema nodosum، pustule، alopecia)
+- Skin Thickness & Sclerodactyly Assessment
+- Nail & Nailfold Examination
+- Nodule & Tophus Examination
+- Genital Examination
+
+### 4. Peripheral Vascular
+- Bilateral Arm Blood Pressure
+- Peripheral Pulses Examination
+- Vascular Bruit Auscultation (carotid، subclavian، renal، femoral)
+- Digital Perfusion Examination (رنگ، دما، cap refill، زخم/gangrene، Allen test)
+- Peripheral Edema
+
+### 5. Musculoskeletal
+- Multi-joint Screening Survey (GALS)
+- Hand & Wrist Examination
+- Elbow Examination
+- Shoulder Examination
+- Hip Examination
+- Knee Examination
+- Ankle & Foot Examination (شامل MTP، پاشنه، plantar fascia، Achilles)
+- Cervical Spine Examination
+- Thoracolumbar Spine Examination
+- Sacroiliac Joint Examination (شامل FABER، Gaenslen، pelvic compression)
+- Gait Assessment
+- Muscle Examination (power، bulk، tenderness، sit-to-stand)
+- Bone Examination (tenderness، deformity، warmth)
+
+### 6. Systemic Examination
+- Respiratory Examination
+- Cardiovascular Examination
+- Abdominal Examination
+- Peripheral Neurological Examination
+
+### 7. Special Maneuvers
+- Finkelstein Test
+- Pathergy Test
+- Straight Leg Raise
+- Axial Mobility Measurements (Schober، Chest Expansion، Occiput-to-Wall)
+
+---
+
+## ماتریس پوشش: کدام آیتم‌ها حامل تشخیص هر کیس‌اند
+
+| کیس | آیتم‌های کلیدی | نقش |
+|---|---|---|
+| Gout | Ankle & Foot، Nodule & Tophus | یافته‌ی اصلی |
+| CPPD | Hand & Wrist، Vital Signs (تب) | یافته‌ی اصلی، تشخیص افتراقی با septic |
+| Septic Arthritis | Knee، Vital Signs، General Appearance | یافته‌ی اصلی و اورژانس |
+| Reactive Arthritis | Ankle & Foot، Eye، Skin، Genital، Oral | enthesitis و ویژگی‌های خارج مفصلی |
+| RA | Hand & Wrist، Ankle & Foot (squeeze)، GALS، Nodule | الگوی symmetric small-joint |
+| AS | Sacroiliac، Axial Mobility، Straight Leg Raise، Eye | رد سیاتیک و یافته‌ی اصلی |
+| JIA | Knee، Hand & Wrist، Gait، Eye، Lymph Node/Abdominal | oligoarticular، uveitis، سیستمیک |
+| SLE | Skin، Oral، GALS، Peripheral Edema، Respiratory، Cardiovascular | malar rash، ulcer، serositis، nephritis |
+| Sjögren | Oral، Salivary Gland، Eye | خشکی دهان، parotid، caries |
+| SSc | Skin Thickness، Digital Perfusion، Nail & Nailfold، Oral، Respiratory | یافته‌ی اصلی |
+| Pes Anserine | Knee | palpation سطح داخلی تیبیا، رد effusion |
+| De Quervain | Finkelstein، Hand & Wrist | یافته‌ی اصلی |
+| Paget | Bone Examination | یافته‌ی اصلی |
+| Osteomalacia | Gait، Muscle، Bone | waddling، myopathy پروگزیمال |
+| Osteoporosis | Thoracolumbar Spine | tenderness مهره‌ای، kyphosis |
+| Buerger | Peripheral Pulses، Digital Perfusion | یافته‌ی اصلی |
+| Kawasaki | Eye، Oral، Lymph Node، Skin، Hand & Foot (از Edema/Skin)، Cardiovascular | معیارهای تشخیصی |
+| PAN | Skin (livedo)، Abdominal، Peripheral Neurological، Genital | mononeuritis، livedo |
+| EGPA | Nasal، Respiratory، Skin، Peripheral Neurological | wheeze، purpura، neuropathy |
+| MPA | Peripheral Edema، Skin، Respiratory | nephritis، purpura |
+| GPA | Nasal، Respiratory، Skin، Eye | ulcer/saddle nose، lung |
+| Takayasu | Bilateral Arm BP، Peripheral Pulses، Vascular Bruit، Cardiovascular | یافته‌ی اصلی |
+| Behçet | Eye، Fundoscopy، Oral، Genital، Pathergy، Skin | یافته‌ی اصلی |
+| GCA | Temporal Artery، Fundoscopy، Muscle/Shoulder (PMR) | یافته‌ی اصلی |
